@@ -1,0 +1,100 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased transition-colors duration-300;
+  }
+}
+
+/* Global smooth dark-mode adaptation for utility panels */
+.dark .bg-white {
+  background-color: #0f172a;
+}
+.dark .bg-slate-50 {
+  background-color: #111c33;
+}
+.dark .bg-slate-50\/70,
+.dark .bg-slate-50\/60,
+.dark .bg-slate-50\/40 {
+  background-color: rgba(30, 41, 59, 0.55);
+}
+.dark .bg-slate-100 {
+  background-color: #1e293b;
+}
+.dark .border-slate-200 {
+  border-color: #263449;
+}
+.dark .border-slate-300 {
+  border-color: #334155;
+}
+.dark .border-slate-100 {
+  border-color: #1e293b;
+}
+.dark .text-slate-900 {
+  color: #f8fafc;
+}
+.dark .text-slate-800 {
+  color: #e2e8f0;
+}
+.dark .text-slate-700 {
+  color: #cbd5e1;
+}
+.dark .text-slate-600 {
+  color: #94a3b8;
+}
+.dark .text-slate-500 {
+  color: #94a3b8;
+}
+.dark input,
+.dark select,
+.dark textarea {
+  background-color: #0f172a;
+  color: #f8fafc;
+  border-color: #334155;
+}
+
+/* Smooth card elevation on hover */
+.mizan-card {
+  @apply transition-all duration-200 ease-out;
+}
+.mizan-card:hover {
+  @apply shadow-md;
+}
+
+/* Custom sleek range slider thumb for Price Simulator */
+input[type='range'].mizan-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: transparent;
+  cursor: pointer;
+}
+input[type='range'].mizan-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 4px solid #059669;
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.45);
+  transition: transform 0.15s ease;
+}
+input[type='range'].mizan-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+input[type='range'].mizan-slider::-moz-range-thumb {
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  background: #ffffff;
+  border: 4px solid #059669;
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.45);
+}
+
+.leaflet-container {
+  z-index: 1;
+  border-radius: 0.75rem;
+}
