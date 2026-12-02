@@ -4,34 +4,58 @@
 
 @layer base {
   body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    @apply bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 antialiased transition-colors duration-300;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #f7f8fa;
+    color: #0f172a;
+    font-feature-settings: 'cv02', 'cv03', 'cv04', 'cv11';
+    @apply transition-colors duration-200;
+  }
+
+  .dark body {
+    background-color: #090a0d;
+    color: #f1f5f9;
   }
 }
 
-/* Global smooth dark-mode adaptation for utility panels */
+.num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Crisp semantic fintech surface helpers */
+.surface {
+  @apply bg-white dark:bg-obsidian-900 border border-zinc-200/80 dark:border-obsidian-700/80 rounded-2xl shadow-card dark:shadow-card-dark transition-all duration-200;
+}
+
+.surface-subtle {
+  @apply bg-zinc-50/90 dark:bg-obsidian-850 border border-zinc-200/70 dark:border-obsidian-700/70 rounded-xl;
+}
+
+.mizan-card {
+  @apply transition-all duration-200 ease-out;
+}
+.mizan-card:hover {
+  @apply shadow-card-hover;
+}
+
+/* Harmonized dark-mode overrides for any remaining utility classes */
 .dark .bg-white {
-  background-color: #0f172a;
+  background-color: #111318;
 }
-.dark .bg-slate-50 {
-  background-color: #111c33;
-}
+.dark .bg-slate-50,
 .dark .bg-slate-50\/70,
 .dark .bg-slate-50\/60,
 .dark .bg-slate-50\/40 {
-  background-color: rgba(30, 41, 59, 0.55);
+  background-color: #161920;
 }
 .dark .bg-slate-100 {
-  background-color: #1e293b;
+  background-color: #1d212b;
 }
-.dark .border-slate-200 {
-  border-color: #263449;
-}
+.dark .border-slate-200,
 .dark .border-slate-300 {
-  border-color: #334155;
+  border-color: #262b36;
 }
 .dark .border-slate-100 {
-  border-color: #1e293b;
+  border-color: #1d212b;
 }
 .dark .text-slate-900 {
   color: #f8fafc;
@@ -42,29 +66,71 @@
 .dark .text-slate-700 {
   color: #cbd5e1;
 }
-.dark .text-slate-600 {
-  color: #94a3b8;
-}
+.dark .text-slate-600,
 .dark .text-slate-500 {
   color: #94a3b8;
+}
+.dark .bg-amber-50,
+.dark .bg-amber-50\/80,
+.dark .bg-amber-50\/60,
+.dark .bg-amber-50\/40 {
+  background-color: rgba(180, 83, 9, 0.14);
+}
+.dark .bg-emerald-50,
+.dark .bg-emerald-50\/80,
+.dark .bg-emerald-50\/70,
+.dark .bg-emerald-50\/60,
+.dark .bg-emerald-50\/50,
+.dark .bg-emerald-50\/40 {
+  background-color: rgba(5, 150, 105, 0.14);
+}
+.dark .bg-rose-50,
+.dark .bg-rose-50\/70,
+.dark .bg-rose-50\/60 {
+  background-color: rgba(225, 29, 72, 0.14);
+}
+.dark .bg-indigo-50,
+.dark .bg-indigo-50\/70,
+.dark .bg-indigo-50\/60,
+.dark .bg-indigo-50\/50 {
+  background-color: rgba(79, 70, 229, 0.15);
+}
+.dark .bg-blue-50,
+.dark .bg-blue-50\/40 {
+  background-color: rgba(37, 99, 235, 0.15);
+}
+.dark .text-amber-950,
+.dark .text-amber-900,
+.dark .text-amber-800 {
+  color: #fde68a;
+}
+.dark .text-emerald-950,
+.dark .text-emerald-900,
+.dark .text-emerald-800 {
+  color: #a7f3d0;
+}
+.dark .text-rose-950,
+.dark .text-rose-900,
+.dark .text-rose-800 {
+  color: #fecdd3;
+}
+.dark .text-indigo-950,
+.dark .text-indigo-900,
+.dark .text-indigo-800 {
+  color: #c7d2fe;
+}
+.dark .text-blue-900 {
+  color: #bfdbfe;
 }
 .dark input,
 .dark select,
 .dark textarea {
-  background-color: #0f172a;
+  background-color: #161920;
   color: #f8fafc;
-  border-color: #334155;
+  border-color: #2a303e;
 }
 
-/* Smooth card elevation on hover */
-.mizan-card {
-  @apply transition-all duration-200 ease-out;
-}
-.mizan-card:hover {
-  @apply shadow-md;
-}
-
-/* Custom sleek range slider thumb for Price Simulator */
+/* Precision range slider */
 input[type='range'].mizan-slider {
   -webkit-appearance: none;
   appearance: none;
@@ -74,27 +140,28 @@ input[type='range'].mizan-slider {
 input[type='range'].mizan-slider::-webkit-slider-thumb {
   -webkit-appearance: none;
   appearance: none;
-  width: 24px;
-  height: 24px;
+  width: 22px;
+  height: 22px;
   border-radius: 9999px;
   background: #ffffff;
-  border: 4px solid #059669;
-  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.45);
-  transition: transform 0.15s ease;
+  border: 3px solid #059669;
+  box-shadow: 0 2px 10px rgba(5, 150, 105, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 input[type='range'].mizan-slider::-webkit-slider-thumb:hover {
-  transform: scale(1.15);
+  transform: scale(1.12);
+  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.45);
 }
 input[type='range'].mizan-slider::-moz-range-thumb {
-  width: 24px;
-  height: 24px;
+  width: 22px;
+  height: 22px;
   border-radius: 9999px;
   background: #ffffff;
-  border: 4px solid #059669;
-  box-shadow: 0 4px 14px rgba(5, 150, 105, 0.45);
+  border: 3px solid #059669;
+  box-shadow: 0 2px 10px rgba(5, 150, 105, 0.35);
 }
 
 .leaflet-container {
   z-index: 1;
-  border-radius: 0.75rem;
+  border-radius: 0.875rem;
 }

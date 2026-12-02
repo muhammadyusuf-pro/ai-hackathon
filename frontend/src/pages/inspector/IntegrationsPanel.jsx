@@ -56,7 +56,7 @@ export default function IntegrationsPanel() {
             <div className="rounded-xl bg-slate-50 border border-slate-200 p-3 text-xs space-y-1">
               <div><strong>Subyekt:</strong> {soliqRes.llc_name} (STIR: {soliqRes.tax_id})</div>
               <div><strong>Tasdiqlangan summa:</strong> {formatUzs(soliqRes.paid_total_uzs)}</div>
-              <div><strong>Holat:</strong> ✅ Fiskal chek tasdiqlandi ({soliqRes.source})</div>
+              <div><strong>Holat:</strong> Fiskal chek tasdiqlandi ({soliqRes.source})</div>
             </div>
           )}
         </div>

@@ -156,7 +156,7 @@ export default function ComplaintForm({ location, preselectedStore }) {
           <div className="text-xs space-y-0.5">
             <div className="font-bold text-sm">
               {myGovSignedIn
-                ? "✅ my.gov.uz (OneID) orqali tasdiqlangan (Demo konsepsiya)"
+                ? "my.gov.uz (OneID) orqali tasdiqlangan (Demo konsepsiya)"
                 : "Shikoyat yuborish uchun my.gov.uz (OneID) orqali kirish talab etiladi"}
             </div>
             <p className="opacity-85">
@@ -230,7 +230,7 @@ export default function ComplaintForm({ location, preselectedStore }) {
               >
                 {products.map((p) => (
                   <option key={p.code} value={p.code}>
-                    {p.icon} {p.name_uz}
+                    {p.name_uz} ({p.unit_uz})
                   </option>
                 ))}
               </select>
@@ -387,7 +387,7 @@ export default function ComplaintForm({ location, preselectedStore }) {
 
           {result.is_escalated && (
             <div className="text-xs text-amber-300 font-semibold">
-              ⚡ Eskalatsiya sabablari:{' '}
+              Eskalatsiya sabablari:{' '}
               {result.escalation_reasons.map((r) => ESCALATION_REASON_LABELS[r] || r).join('; ')}
             </div>
           )}
@@ -426,8 +426,8 @@ export default function ComplaintForm({ location, preselectedStore }) {
                     </div>
                     <div className="flex items-center gap-2">
                       {canNegotiate && (
-                        <span className="px-2 py-0.5 rounded-full bg-amber-100 text-amber-900 text-[11px] font-semibold">
-                          ⏱ {formatCountdownDays(c.remaining_seconds)}
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 border border-amber-200/80 dark:border-amber-800 text-[11px] font-semibold">
+                          <Clock className="w-3 h-3" /> {formatCountdownDays(c.remaining_seconds)}
                         </span>
                       )}
                       <span className={`px-2.5 py-0.5 rounded-full text-[11px] font-semibold ${st.cls}`}>{st.text}</span>

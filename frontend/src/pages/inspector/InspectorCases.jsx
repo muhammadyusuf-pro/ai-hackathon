@@ -7,6 +7,7 @@ import {
   XCircle,
   MapPin,
   FileText,
+  Volume2,
 } from 'lucide-react';
 import {
   ResponsiveContainer,
@@ -216,9 +217,9 @@ export default function InspectorCases() {
               )}
 
               {detail.case.voice_audio_url && (
-                <div className="p-3 rounded-xl bg-indigo-50/60 dark:bg-indigo-950/30 border border-indigo-200 dark:border-indigo-800 space-y-1">
-                  <div className="text-xs font-bold text-indigo-900 dark:text-indigo-200">
-                    🎙️ Biriktirilgan ovozli xabar (audio):
+                <div className="surface-subtle p-3 space-y-1.5">
+                  <div className="text-xs font-semibold text-zinc-700 dark:text-zinc-200 flex items-center gap-1.5">
+                    <Volume2 className="w-3.5 h-3.5 text-emerald-600" /> Biriktirilgan ovozli xabar (audio)
                   </div>
                   <audio controls src={detail.case.voice_audio_url} className="h-8 w-full max-w-md" />
                 </div>

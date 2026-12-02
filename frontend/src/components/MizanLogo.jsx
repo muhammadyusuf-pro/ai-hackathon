@@ -1,43 +1,41 @@
 import React from 'react';
 
-export default function MizanLogo({ size = 42 }) {
+export default function MizanLogo({ size = 38 }) {
   return (
     <div
       style={{ width: size, height: size }}
-      className="relative rounded-2xl bg-gradient-to-br from-emerald-500 via-teal-600 to-indigo-700 p-1.5 shadow-lg shadow-emerald-600/25 flex items-center justify-center group shrink-0"
+      className="relative rounded-xl bg-zinc-950 dark:bg-emerald-600 p-1.5 shadow-sm ring-1 ring-black/10 dark:ring-white/15 flex items-center justify-center group shrink-0"
     >
       <svg
-        viewBox="0 0 48 48"
+        viewBox="0 0 40 40"
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         className="w-full h-full"
         aria-label="Mizan AI balance scale logo"
       >
-        {/* Base & central pillar */}
+        {/* Minimal architectural balance pedestal */}
         <path
-          d="M15 40H33M24 10V40"
+          d="M12.5 33H27.5M20 8V33"
           stroke="#FFFFFF"
-          strokeWidth="3"
+          strokeWidth="2.4"
           strokeLinecap="round"
         />
-        <circle cx="24" cy="10" r="3" fill="#FDE047" />
+        <circle cx="20" cy="8" r="2.3" fill="#F59E0B" />
 
-        {/* Animated balance beam + pans */}
-        <g className="origin-[24px_14px] group-hover:animate-beam-float">
+        {/* Subtle animated balance beam & geometric dishes */}
+        <g className="origin-[20px_12px] group-hover:animate-beam-float">
           <path
-            d="M8 16L24 13L40 16"
+            d="M7 13.5L20 11L33 13.5"
             stroke="#FFFFFF"
-            strokeWidth="2.8"
+            strokeWidth="2.2"
             strokeLinecap="round"
             strokeLinejoin="round"
           />
-          {/* Left pan strings & dish */}
-          <path d="M10 16L6.5 26H13.5L10 16Z" stroke="#E2E8F0" strokeWidth="1.6" strokeLinejoin="round" />
-          <path d="M5 26C5 29.2 7.2 31.5 10 31.5C12.8 31.5 15 29.2 15 26H5Z" fill="#FDE047" />
+          <path d="M9 13.5L6.2 21.5H11.8L9 13.5Z" stroke="#A1A1AA" strokeWidth="1.3" strokeLinejoin="round" />
+          <path d="M5 21.5C5 23.8 6.8 25.5 9 25.5C11.2 25.5 13 23.8 13 21.5H5Z" fill="#10B981" className="dark:fill-amber-300" />
 
-          {/* Right pan strings & dish */}
-          <path d="M38 16L34.5 26H41.5L38 16Z" stroke="#E2E8F0" strokeWidth="1.6" strokeLinejoin="round" />
-          <path d="M33 26C33 29.2 35.2 31.5 38 31.5C40.8 31.5 43 29.2 43 26H33Z" fill="#6EE7B7" />
+          <path d="M31 13.5L28.2 21.5H33.8L31 13.5Z" stroke="#A1A1AA" strokeWidth="1.3" strokeLinejoin="round" />
+          <path d="M27 21.5C27 23.8 28.8 25.5 31 25.5C33.2 25.5 35 23.8 35 21.5H27Z" fill="#F59E0B" className="dark:fill-white" />
         </g>
       </svg>
     </div>

@@ -69,10 +69,10 @@ export default function NearbyStoresMap({ origin, stores, selectedStore, onSelec
       }).addTo(group);
 
       marker.bindPopup(
-        `<div style="font-size:12px;">
-          <b>${st.name}</b> ${st.is_honest_price ? '✅ Halol narx' : ''}<br/>
-          Narx: <b>${formatUzs(st.discounted_price_uzs)}</b> ${st.discount_percent ? `(-${st.discount_percent}%)` : ''}<br/>
-          Masofa: ${st.distance_km} km • Reyting: ${st.honest_rating}/100
+        `<div style="font-size:12px;font-family:'Plus Jakarta Sans',sans-serif;">
+          <b>${st.name}</b> ${st.is_honest_price ? '<span style="color:#059669;font-weight:700;">· Halol narx</span>' : ''}<br/>
+          Savat: <b>${formatUzs(st.discounted_price_uzs)}</b><br/>
+          Masofa: ${st.distance_km} km · Reyting: ${st.honest_rating}/100
         </div>`
       );
       marker.on('click', () => onSelectStore?.(st));

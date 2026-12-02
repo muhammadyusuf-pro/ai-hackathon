@@ -14,9 +14,11 @@ import {
   ShoppingBag,
   MessageSquare,
   Sliders,
+  Volume2,
 } from 'lucide-react';
 import { api } from '../../api/client';
 import StorePricingPanel from './StorePricingPanel';
+import ProductIcon from '../../components/ProductIcon';
 import {
   COMPLAINT_TYPE_LABELS,
   STATUS_LABELS,
@@ -156,7 +158,7 @@ export default function StoreOwnerShell() {
           <div className="text-2xl font-extrabold">{kpis.honest_rating} / 100</div>
           <div className="text-[11px] font-semibold">
             {store.is_honest_price
-              ? '✅ Halol narx belgisi faol'
+              ? 'Halol narx belgisi faol'
               : `Faol shikoyatlar: ${kpis.complaints_30d} ta (80+ uchun kamaytiring)`}
           </div>
         </div>
@@ -279,9 +281,9 @@ export default function StoreOwnerShell() {
 
                 {/* Direct Audio Message from Consumer (Playable) */}
                 {c.voice_audio_url && (
-                  <div className="rounded-xl bg-indigo-50/60 dark:bg-indigo-950/30 border border-indigo-200 dark:border-indigo-800 p-2.5 space-y-1">
-                    <div className="text-[11px] font-bold text-indigo-800 dark:text-indigo-200">
-                      🎙️ Anonim iste'molchining ovozli xabari:
+                  <div className="surface-subtle p-3 space-y-1.5">
+                    <div className="text-[11px] font-semibold text-zinc-600 dark:text-zinc-300 flex items-center gap-1.5">
+                      <Volume2 className="w-3.5 h-3.5 text-emerald-600" /> Anonim iste'molchining ovozli xabari
                     </div>
                     <audio controls src={c.voice_audio_url} className="h-8 w-full max-w-md" />
                   </div>
@@ -389,8 +391,10 @@ export default function StoreOwnerShell() {
                 )}
 
                 {c.store_resolution_note && (
-                  <div className="p-2.5 rounded-xl bg-emerald-50 border border-emerald-200 text-xs text-emerald-900 flex items-center justify-between gap-2">
-                    <span>✅ {c.store_resolution_note}</span>
+                  <div className="p-2.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/30 border border-emerald-200 dark:border-emerald-800 text-xs text-emerald-900 dark:text-emerald-200 flex items-center justify-between gap-2">
+                    <span className="inline-flex items-center gap-1.5">
+                      <CheckCircle2 className="w-4 h-4 text-emerald-600 shrink-0" /> {c.store_resolution_note}
+                    </span>
                     {c.store_resolution_photo_url && (
                       <img src={c.store_resolution_photo_url} alt="Tuzatilgan" className="h-12 rounded border border-emerald-300" />
                     )}
@@ -415,12 +419,13 @@ export default function StoreOwnerShell() {
             {expiryItems.map((it) => (
               <div key={it.id} className="rounded-xl border border-amber-200 bg-amber-50/40 p-4 space-y-3">
                 <div className="flex items-start justify-between gap-2">
-                  <div>
-                    <div className="font-bold text-slate-900 text-sm">
-                      {it.icon} {it.item_label_uz}
-                    </div>
-                    <div className="text-xs text-slate-600 mt-0.5">
-                      Oddiy narx: {formatUzs(it.regular_price_uzs)} • Muddat: <strong>{it.expires_at}</strong> ({it.days_left} kun qoldi)
+                  <div className="flex items-center gap-2.5">
+                    <ProductIcon code={it.product_code} size="sm" />
+                    <div>
+                      <div className="font-bold text-slate-900 text-sm">{it.item_label_uz}</div>
+                      <div className="text-xs text-slate-600 mt-0.5 num">
+                        Soliq narxi: {formatUzs(it.regular_price_uzs)} · Muddat: <strong>{it.expires_at}</strong> ({it.days_left} kun)
+                      </div>
                     </div>
                   </div>
                   {it.is_listed_on_feed && (
@@ -470,13 +475,14 @@ export default function StoreOwnerShell() {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {demand.signals.map((sig) => (
               <div key={sig.product_code} className="rounded-xl border border-slate-200 p-3.5 flex items-start justify-between gap-3">
-                <div>
-                  <div className="font-bold text-slate-900 text-sm">
-                    {sig.icon} {sig.product_name_uz}
-                  </div>
-                  <p className="text-xs text-slate-600 mt-1">{sig.stock_signal_uz}</p>
-                  <div className="text-[11px] text-slate-400 mt-1">
-                    Hududiy qidiruvlar: {sig.search_queries_7d} marta
+                <div className="flex items-start gap-2.5">
+                  <ProductIcon code={sig.product_code} size="sm" />
+                  <div>
+                    <div className="font-bold text-slate-900 text-sm">{sig.product_name_uz}</div>
+                    <p className="text-xs text-slate-600 mt-0.5">{sig.stock_signal_uz}</p>
+                    <div className="text-[11px] text-slate-400 mt-1 num">
+                      Hududiy qidiruvlar: {sig.search_queries_7d} marta
+                    </div>
                   </div>
                 </div>
                 <span
