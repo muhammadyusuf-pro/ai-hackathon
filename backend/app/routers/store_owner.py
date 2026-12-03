@@ -525,6 +525,7 @@ def get_store_pricing_intelligence(store_id: int, db: Session = Depends(get_db))
                 "my_regular_price_uzs": soliq_base_price,
                 "discount_percent": current_discount_pct,
                 "my_price_uzs": my_effective_price,
+                "in_stock": bool(my_sp.in_stock),
                 "market_avg_uzs": market_avg,
                 "unit_cost_uzs": unit_cost,
                 "recommended_discount_percent": recommended_discount_pct,
@@ -590,6 +591,45 @@ def apply_single_discount(store_id: int, payload: ApplyDiscountRequest, db: Sess
             f"Soliq asosiy narxi ({sp.regular_price_uzs:,} so'm) o'zgarmadi; "
             f"-{pct}% chegirma qo'llanildi → sotuv narxi: {sp.discounted_price_uzs:,} so'm!"
         ),
+    }
+
+
+class ToggleStockRequest(BaseModel):
+    product_code: str
+    in_stock: bool
+
+
+@router.post("/{store_id}/pricing/availability")
+def toggle_product_availability(store_id: int, payload: ToggleStockRequest, db: Session = Depends(get_db)):
+    """Allows the store owner to mark a product as in stock (Bor) or out of stock (Tugagan)."""
+    rows = (
+        db.query(StorePrice)
+        .filter(
+            StorePrice.store_id == store_id,
+            StorePrice.product_code == payload.product_code,
+            StorePrice.is_near_expiry == False,
+        )
+        .all()
+    )
+    if not rows:
+        raise HTTPException(status_code=404, detail="Mahsulot topilmadi")
+
+    for sp in rows:
+        sp.in_stock = bool(payload.in_stock)
+        sp.updated_at = datetime.utcnow()
+    db.commit()
+
+    prod = db.query(Product).filter(Product.code == payload.product_code).first()
+    p_name = prod.name_uz if prod else payload.product_code
+    msg = (
+        f"{p_name}: do'konda mavjud (Bor) deb belgilandi — iste'molchilarga ko'rinadi."
+        if payload.in_stock
+        else f"{p_name}: tugagan (Mavjud emas) deb belgilandi — iste'molchilar savatidan yashirildi."
+    )
+    return {
+        "product_code": payload.product_code,
+        "in_stock": bool(payload.in_stock),
+        "message_uz": msg,
     }
 
 

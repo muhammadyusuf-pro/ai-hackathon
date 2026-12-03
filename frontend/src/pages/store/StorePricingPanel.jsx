@@ -102,6 +102,21 @@ export default function StorePricingPanel({ storeId, pricingData, onRefresh, onT
     }
   };
 
+  const handleToggleStock = async (productCode, nextInStock) => {
+    setBusyCode(`stock-${productCode}`);
+    try {
+      const res = await api.toggleStoreProductStock(storeId, productCode, nextInStock);
+      onToast(res.message_uz);
+      onRefresh();
+    } catch (e) {
+      onToast(e.message);
+    } finally {
+      setBusyCode('');
+    }
+  };
+
+  const inStockCount = items.filter((it) => it.in_stock !== false).length;
+
   if (!activeItem || !sim) {
     return <div className="surface p-6 text-sm text-zinc-500">Narx ma'lumotlari yuklanmoqda...</div>;
   }
@@ -128,11 +143,16 @@ export default function StorePricingPanel({ storeId, pricingData, onRefresh, onT
       <section className="surface p-5 space-y-4">
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div>
-            <h3 className="font-extrabold text-zinc-950 dark:text-white text-base flex items-center gap-2">
-              <TrendingUp className="w-4 h-4 text-emerald-600" /> Soliq narxlari va chegirmalar
-            </h3>
+            <div className="flex flex-wrap items-center gap-2">
+              <h3 className="font-extrabold text-zinc-950 dark:text-white text-base flex items-center gap-2">
+                <TrendingUp className="w-4 h-4 text-emerald-600" /> Soliq narxlari, mavjudlik va chegirmalar
+              </h3>
+              <span className="px-2 py-0.5 rounded-md text-[11px] font-semibold bg-zinc-100 dark:bg-obsidian-800 text-zinc-700 dark:text-zinc-300 num">
+                Mavjud: {inStockCount} / {items.length}
+              </span>
+            </div>
             <p className="text-xs text-zinc-500 mt-0.5">
-              Asosiy narx Soliq tizimidan olingan (o'zgarmas). Faqat chegirma (%) ni sozlang.
+              Asosiy narx Soliq tizimidan olingan (o'zgarmas). Mahsulot bor/yo'qligini belgilang va chegirma (%) qo'shing.
             </p>
           </div>
           <button
@@ -147,10 +167,11 @@ export default function StorePricingPanel({ storeId, pricingData, onRefresh, onT
         </div>
 
         <div className="overflow-x-auto">
-          <table className="w-full text-xs min-w-[740px]">
+          <table className="w-full text-xs min-w-[820px]">
             <thead>
               <tr className="border-b border-zinc-200 dark:border-obsidian-700 text-zinc-400 text-[11px] uppercase tracking-wider text-left">
                 <th className="py-3 px-2 font-semibold">Mahsulot</th>
+                <th className="py-3 px-2 font-semibold text-center">Mavjudlik</th>
                 <th className="py-3 px-2 font-semibold text-right">
                   <span className="inline-flex items-center gap-1">
                     <Lock className="w-3 h-3" /> Soliq narxi
@@ -166,13 +187,16 @@ export default function StorePricingPanel({ storeId, pricingData, onRefresh, onT
             <tbody className="divide-y divide-zinc-100 dark:divide-obsidian-800 num">
               {items.map((it) => {
                 const isSelected = it.product_code === activeItem.product_code;
+                const inStock = it.in_stock !== false;
                 const alreadyMatched = it.discount_percent === it.recommended_discount_percent;
                 return (
                   <tr
                     key={it.product_code}
                     onClick={() => setSelectedCode(it.product_code)}
                     className={`cursor-pointer transition ${
-                      isSelected
+                      !inStock
+                        ? 'opacity-55 bg-zinc-50/70 dark:bg-obsidian-850/60'
+                        : isSelected
                         ? 'bg-emerald-50/60 dark:bg-emerald-950/25'
                         : 'hover:bg-zinc-50 dark:hover:bg-obsidian-850'
                     }`}
@@ -185,6 +209,27 @@ export default function StorePricingPanel({ storeId, pricingData, onRefresh, onT
                           <div className="text-[10px] text-zinc-400">{it.unit_uz}</div>
                         </div>
                       </div>
+                    </td>
+                    <td className="py-3 px-2 text-center" onClick={(e) => e.stopPropagation()}>
+                      <button
+                        type="button"
+                        disabled={busyCode === `stock-${it.product_code}`}
+                        onClick={() => handleToggleStock(it.product_code, !inStock)}
+                        role="switch"
+                        aria-checked={inStock}
+                        className={`inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold border transition ${
+                          inStock
+                            ? 'bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border-emerald-200 dark:border-emerald-800'
+                            : 'bg-zinc-100 dark:bg-obsidian-800 text-rose-600 dark:text-rose-400 border-zinc-200 dark:border-obsidian-700'
+                        }`}
+                      >
+                        <span
+                          className={`w-2 h-2 rounded-full ${
+                            inStock ? 'bg-emerald-500' : 'bg-rose-500'
+                          }`}
+                        />
+                        {inStock ? 'Bor' : 'Tugagan'}
+                      </button>
                     </td>
                     <td className="py-3 px-2 text-right font-mono text-zinc-500">
                       {formatUzs(it.soliq_base_price_uzs)}
@@ -210,16 +255,18 @@ export default function StorePricingPanel({ storeId, pricingData, onRefresh, onT
                     <td className="py-3 px-2 text-right" onClick={(e) => e.stopPropagation()}>
                       <button
                         type="button"
-                        disabled={busyCode === it.product_code || alreadyMatched}
+                        disabled={!inStock || busyCode === it.product_code || alreadyMatched}
                         onClick={() => handleApplyDiscount(it.product_code, it.recommended_discount_percent)}
                         className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-[11px] font-semibold transition ${
-                          alreadyMatched
+                          !inStock
+                            ? 'bg-zinc-100 dark:bg-obsidian-800 text-zinc-400 cursor-not-allowed'
+                            : alreadyMatched
                             ? 'bg-zinc-100 dark:bg-obsidian-800 text-emerald-600 dark:text-emerald-400 cursor-default'
                             : 'bg-zinc-950 dark:bg-white text-white dark:text-zinc-950 hover:opacity-90'
                         }`}
                       >
                         <CheckCircle2 className="w-3.5 h-3.5" />
-                        {alreadyMatched ? "Qo'llangan" : `-${it.recommended_discount_percent}%`}
+                        {!inStock ? 'Tugagan' : alreadyMatched ? "Qo'llangan" : `-${it.recommended_discount_percent}%`}
                       </button>
                     </td>
                   </tr>

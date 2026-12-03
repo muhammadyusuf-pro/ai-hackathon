@@ -133,7 +133,17 @@ async def run_smoke():
         pricing_after = (await client.get("/api/store/1/pricing")).json()
         milk_after = [x for x in pricing_after["items"] if x["product_code"] == "milk"][0]
         assert milk_after["soliq_base_price_uzs"] == soliq_base_before
-        print("[OK] Soliq price integrity verified: base price locked, discount-only Apply & Apply-all work", flush=True)
+
+        # 5b. Store Owner marks Milk out of stock -> Namuna Market disappears from consumer Milk basket; marks back in stock -> reappears
+        oos = await client.post("/api/store/1/pricing/availability", json={"product_code": "milk", "in_stock": False})
+        assert oos.status_code == 200 and oos.json()["in_stock"] is False
+        nb_after_oos = (
+            await client.get("/api/consumer/stores/nearby?products=milk:1&lat=41.2856&lon=69.2036&radius_km=2")
+        ).json()
+        assert all(s["store_id"] != 1 for s in nb_after_oos["stores"]), "Out-of-stock store must not appear in consumer basket!"
+        back = await client.post("/api/store/1/pricing/availability", json={"product_code": "milk", "in_stock": True})
+        assert back.status_code == 200 and back.json()["in_stock"] is True
+        print("[OK] Soliq price integrity + In-Stock/Out-of-Stock toggle verified end-to-end", flush=True)
 
         # 6. Competition Committee: 5 Executive KPIs, Isolation Forest 14 regions, Samarkand 4-wholesaler Cartel (+18%, 86%, 0.98) + Control, Daily Laspeyres, CSV
         an = (await client.get("/api/inspector/analytics/overview", headers=HEADERS)).json()

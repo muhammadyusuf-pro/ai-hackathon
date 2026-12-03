@@ -183,7 +183,11 @@ def get_nearby_stores(
     products_map = {p.code: p for p in db.query(Product).all()}
     price_rows = (
         db.query(StorePrice)
-        .filter(StorePrice.product_code.in_(basket_codes), StorePrice.is_near_expiry == False)
+        .filter(
+            StorePrice.product_code.in_(basket_codes),
+            StorePrice.is_near_expiry == False,
+            StorePrice.in_stock == True,
+        )
         .all()
     )
     price_lookup = {(p.store_id, p.product_code): p for p in price_rows}
@@ -339,7 +343,11 @@ def get_discounts_feed(db: Session = Depends(get_db)):
     products_map = {p.code: p for p in db.query(Product).all()}
     today = date.today()
 
-    items = db.query(StorePrice).filter(StorePrice.discount_percent > 0).all()
+    items = (
+        db.query(StorePrice)
+        .filter(StorePrice.discount_percent > 0, StorePrice.in_stock == True)
+        .all()
+    )
 
     active_discounts = []
     near_expiry_deals = []

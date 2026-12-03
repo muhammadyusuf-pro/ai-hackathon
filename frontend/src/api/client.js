@@ -104,6 +104,12 @@ export const api = {
     }),
   applyAllStoreDiscounts: (storeId = 1) =>
     request(`/api/store/${storeId}/pricing/apply-all`, { method: 'POST' }),
+  toggleStoreProductStock: (storeId, productCode, inStock) =>
+    request(`/api/store/${storeId}/pricing/availability`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ product_code: productCode, in_stock: inStock }),
+    }),
 
   // Inspector / Business Ombudsman (X-API-Key header required)
   getInspectorCases: () =>

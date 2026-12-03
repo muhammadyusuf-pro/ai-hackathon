@@ -73,6 +73,7 @@ class StorePrice(Base):
     regular_price_uzs = Column(Integer, nullable=False)
     discount_percent = Column(Integer, nullable=False, default=0)
     discounted_price_uzs = Column(Integer, nullable=False)
+    in_stock = Column(Boolean, nullable=False, default=True)
     is_near_expiry = Column(Boolean, nullable=False, default=False)
     expires_at = Column(Date, nullable=True)
     updated_at = Column(DateTime, nullable=False, default=datetime.utcnow)

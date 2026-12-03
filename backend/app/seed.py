@@ -9,6 +9,7 @@ import wave
 from datetime import datetime, date, timedelta
 from pathlib import Path
 from PIL import Image, ImageDraw
+from sqlalchemy import text
 from sqlalchemy.orm import Session
 
 from app.config import UPLOAD_DIR, DEMO_LAT, DEMO_LON
@@ -170,8 +171,20 @@ def _last_12_months(ref_date: date) -> list[str]:
     return months
 
 
+def _ensure_schema_columns(db: Session) -> None:
+    """Safely adds newer columns (like store_prices.in_stock) to an existing SQLite DB."""
+    try:
+        cols = [row[1] for row in db.execute(text("PRAGMA table_info(store_prices)")).fetchall()]
+        if cols and "in_stock" not in cols:
+            db.execute(text("ALTER TABLE store_prices ADD COLUMN in_stock BOOLEAN NOT NULL DEFAULT 1"))
+            db.commit()
+    except Exception:
+        pass
+
+
 def seed_database(db: Session, force_reset: bool = False) -> dict:
     Base.metadata.create_all(bind=engine)
+    _ensure_schema_columns(db)
     if force_reset:
         # Delete rows in reverse FK order inside the active session (avoids SQLite drop_all lock)
         for model in (
