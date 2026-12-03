@@ -434,7 +434,7 @@ def get_wallet(user_id: int = Query(1), db: Session = Depends(get_db)):
             "daily_complaints_used": used_today,
         },
         "policy_note_uz": (
-            "Keshbek ballari faqat 'Halol narx' do'konlarida qilingan xaridlar uchun beriladi. "
+            "Keshbek ballari faqat 'Adolatli narx' do'konlarida qilingan xaridlar uchun beriladi. "
             "Shikoyat yuborish uchun hech qachon ball berilmaydi."
         ),
         "transactions": [
@@ -462,7 +462,7 @@ def get_wallet(user_id: int = Query(1), db: Session = Depends(get_db)):
 
 class ScanReceiptRequest(BaseModel):
     user_id: int = 1
-    qr_code: str = "SLQ-2026-HALOL-7741"
+    qr_code: str = "SLQ-2026-FAIR-7741"
     store_id: Optional[int] = None
 
 
@@ -491,8 +491,8 @@ def scan_receipt(payload: ScanReceiptRequest, db: Session = Depends(get_db)):
             "points_earned": 0,
             "new_balance": user.points_balance,
             "message_uz": (
-                f"{verified['store_name']} hozircha 'Halol narx' (80+) reytingiga ega emas "
-                f"(reyting: {verified['honest_rating']}). Keshbek faqat 'Halol narx' do'konlarida beriladi."
+                f"{verified['store_name']} hozircha 'Adolatli narx' (80+) reytingiga ega emas "
+                f"(reyting: {verified['honest_rating']}). Keshbek faqat 'Adolatli narx' do'konlarida beriladi."
             ),
         }
 
@@ -510,7 +510,7 @@ def scan_receipt(payload: ScanReceiptRequest, db: Session = Depends(get_db)):
         points=points_earned,
         receipt_code=verified["receipt_code"],
         amount_uzs=verified["paid_total_uzs"],
-        description_uz=f"{verified['store_name']} (Halol narx) xarid cheki orqali keshbek",
+        description_uz=f"{verified['store_name']} (Adolatli narx) xarid cheki orqali keshbek",
     )
     db.add(tx)
     db.add(
@@ -547,7 +547,7 @@ def redeem_points(payload: RedeemPointsRequest, db: Session = Depends(get_db)):
     if not user or not store:
         raise HTTPException(status_code=404, detail="Foydalanuvchi yoki do'kon topilmadi")
     if store.honest_rating < HONEST_PRICE_THRESHOLD:
-        raise HTTPException(status_code=400, detail="Ballarni faqat 'Halol narx' hamkor do'konlarida ishlatish mumkin.")
+        raise HTTPException(status_code=400, detail="Ballarni faqat 'Adolatli narx' hamkor do'konlarida ishlatish mumkin.")
     if payload.points <= 0 or payload.points > user.points_balance:
         raise HTTPException(status_code=400, detail="Yetarli ball mavjud emas.")
 
@@ -748,7 +748,7 @@ async def create_complaint(
         "findings": findings,
         "message_uz": "Murojaatingiz qabul qilindi va dalillar (rasm/audio/chek) to'g'ridan-to'g'ri do'kon egasiga 3 kunlik kelishuv uchun yuborildi.",
         "points_awarded": 0,
-        "points_policy_uz": "Eslatma: shikoyat yuborish uchun ball berilmaydi (halol tizim prinsipi).",
+        "points_policy_uz": "Eslatma: shikoyat yuborish uchun ball berilmaydi (shaffof tizim prinsipi).",
     }
 
 

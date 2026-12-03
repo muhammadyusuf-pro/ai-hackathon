@@ -15,7 +15,7 @@ Pop-Location
 
 Write-Host "[2/3] FastAPI backend (http://127.0.0.1:8000) ishga tushirilmoqda..." -ForegroundColor Cyan
 $backend = Start-Process -FilePath "backend\.venv\Scripts\uvicorn.exe" `
-    -ArgumentList "app.main:app", "--host", "127.0.0.1", "--port", "8000" `
+    -ArgumentList "app.main:app", "--host", "127.0.0.1", "--port", "8000", "--reload" `
     -WorkingDirectory (Join-Path $PSScriptRoot "backend") `
     -PassThru
 

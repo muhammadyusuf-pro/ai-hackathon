@@ -208,3 +208,28 @@ class Notification(Base):
     message_uz = Column(Text, nullable=False)
     is_read = Column(Boolean, nullable=False, default=False)
     created_at = Column(DateTime, nullable=False, default=datetime.utcnow)
+
+
+class CommitteeNotification(Base):
+    """
+    Structured, deduplicated Competition Committee alert feed covering:
+    - Wholesale & retail multi-factor cartel detections (price + ML forecast divergence + stock withholding)
+    - Regional Isolation Forest price anomalies
+    - Live store stock-out / supply withholding events
+    - High-inflation official SIAT ML forecast warnings
+    """
+    __tablename__ = "committee_notifications"
+
+    id = Column(Integer, primary_key=True, autoincrement=True)
+    alert_key = Column(String(120), nullable=False, unique=True, index=True)
+    category = Column(String(32), nullable=False, index=True)  # cartel | anomaly | stock_alert | ml_forecast
+    severity = Column(String(16), nullable=False, default="high")  # critical | high | medium
+    title_uz = Column(String(220), nullable=False)
+    message_uz = Column(Text, nullable=False)
+    region_code = Column(String(16), nullable=True)
+    product_code = Column(String(32), nullable=True)
+    confidence_score = Column(Float, nullable=True)
+    factors_json = Column(JSON, nullable=False, default=dict)
+    is_read = Column(Boolean, nullable=False, default=False, index=True)
+    acknowledged_at = Column(DateTime, nullable=True)
+    created_at = Column(DateTime, nullable=False, default=datetime.utcnow, index=True)

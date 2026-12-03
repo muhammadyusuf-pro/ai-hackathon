@@ -24,7 +24,7 @@ async def run_smoke():
         totals = [s["basket_total_uzs"] for s in nb["stores"]]
         assert totals == sorted(totals), f"Expected ascending basket totals by default, got {totals}"
         namuna = [s for s in nb["stores"] if s["name"] == "Namuna Market"][0]
-        assert namuna["honest_rating"] == 100 - namuna["complaints_30d"] * 3
+        assert namuna["honest_rating"] < 80  # 8 committee-escalated complaints -> 76/100
 
         # Verify rating, distance & discount filters
         filtered = (
@@ -84,7 +84,8 @@ async def run_smoke():
         assert cancel.status_code == 200 and cancel.json()["status"] == "cancelled_by_agreement"
         print("[OK] 3-day private mediation: anonymous chat + user cancel -> nothing happens, rating restored", flush=True)
 
-        # 4. Namuna Market complaint with direct audio attachment (zero external AI APIs) -> simulate 3d timeout
+        # 4. Namuna Market complaint: rating MUST NOT drop when complaint arrives; drops by -3 ONLY after 3 days pass unresolved!
+        rating_before = (await client.get("/api/store/1/dashboard")).json()["kpis"]["honest_rating"]
         resp2 = await client.post(
             "/api/consumer/complaints",
             data={
@@ -105,9 +106,26 @@ async def run_smoke():
         cid2 = resp2.json()["complaint_id"]
         assert resp2.json()["voice_audio_url"] == "/uploads/seed/demo_voice.wav"
 
+        rating_during_3d = (await client.get("/api/store/1/dashboard")).json()["kpis"]["honest_rating"]
+        assert rating_during_3d == rating_before, "Rating must NOT decrease during the 3-day private mediation window!"
+
         sim3d = await client.post(f"/api/store/1/complaints/{cid2}/simulate-3d")
         assert sim3d.status_code == 200
         assert "sla_timeout_3d" in sim3d.json()["escalation_reasons"]
+
+        rating_after_3d = (await client.get("/api/store/1/dashboard")).json()["kpis"]["honest_rating"]
+        assert rating_after_3d == rating_before - 3, f"Expected -3 rating drop after 3d escalation, got {rating_before} -> {rating_after_3d}"
+
+        # 4b. Rating restoration: +7 clean days decays past penalties & awards +2 clean-streak bonus -> restores past 80+ Halol narx!
+        rec7 = await client.post("/api/store/1/rating/simulate-clean-days", json={"days": 7})
+        assert rec7.status_code == 200
+        rec7_data = rec7.json()
+        assert rec7_data["new_rating"] > rating_after_3d and rec7_data["rating_recovery"]["streak_bonus"] >= 2
+        print(
+            f"[OK] Rating lifecycle: initial={rating_before}, on_new={rating_during_3d}, "
+            f"after_3d={rating_after_3d}, after_+7_clean_days={rec7_data['new_rating']} (bonus=+{rec7_data['rating_recovery']['streak_bonus']})",
+            flush=True,
+        )
 
         detail = (await client.get(f"/api/inspector/cases/{cid2}", headers=HEADERS)).json()
         assert len(detail["case"]["chat_messages"]) >= 1

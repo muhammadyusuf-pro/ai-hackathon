@@ -16,6 +16,7 @@ from app.models import (
     Region,
     ShortageAlert,
     Notification,
+    CommitteeNotification,
 )
 from app.services.escalation import (
     sync_overdue_complaints,
@@ -23,6 +24,14 @@ from app.services.escalation import (
     recalculate_store_rating,
 )
 from app.services.analytics import compute_analytics_overview
+from app.services.committee_notifications import (
+    list_committee_notifications,
+    sync_committee_notifications,
+)
+from app.services.fake_discount import (
+    analyze_discount_authenticity,
+    get_committee_discount_audit_cases,
+)
 
 router = APIRouter(
     prefix="/api/inspector",
@@ -241,7 +250,56 @@ def apply_inspector_decision(
 
 @router.get("/analytics/overview")
 def get_inspector_analytics(db: Session = Depends(get_db)):
-    return compute_analytics_overview(db)
+    overview = compute_analytics_overview(db)
+    sync_committee_notifications(db, overview=overview)
+    return overview
+
+
+@router.get("/notifications")
+def get_committee_notifications(
+    category: str | None = None,
+    unread_only: bool = False,
+    db: Session = Depends(get_db),
+):
+    """Returns deduplicated real-time Committee alerts (cartels, anomalies, stock shifts, ML forecasts)."""
+    return list_committee_notifications(
+        db,
+        category=category,
+        unread_only=unread_only,
+        auto_sync=True,
+    )
+
+
+@router.post("/notifications/{notif_id}/read")
+def mark_committee_notification_read(notif_id: int, db: Session = Depends(get_db)):
+    row = db.query(CommitteeNotification).filter(CommitteeNotification.id == notif_id).first()
+    if not row:
+        raise HTTPException(status_code=404, detail="Bildirishnoma topilmadi")
+    row.is_read = True
+    row.acknowledged_at = datetime.utcnow()
+    db.commit()
+    return {"id": row.id, "is_read": True, "message_uz": "Bildirishnoma tasdiqlandi va o'qilgan deb belgilandi."}
+
+
+@router.post("/notifications/read-all")
+def mark_all_committee_notifications_read(db: Session = Depends(get_db)):
+    now = datetime.utcnow()
+    updated = (
+        db.query(CommitteeNotification)
+        .filter(CommitteeNotification.is_read == False)
+        .update({"is_read": True, "acknowledged_at": now})
+    )
+    db.commit()
+    return {"updated_count": updated, "message_uz": f"Barcha {updated} ta bildirishnoma o'qilgan deb belgilandi."}
+
+
+@router.get("/discount-audit")
+def get_inspector_discount_audit(window_days: int = 30):
+    """
+    Returns evidence-based historical price discount audits for Competition Committee inspectors.
+    `window_days` is a configurable analytical reference window (default 30 days).
+    """
+    return get_committee_discount_audit_cases(window_days=window_days)
 
 
 @router.get("/analytics/export-csv")

@@ -28,6 +28,7 @@ from app.models import (
     SearchEvent,
     ShortageAlert,
     Notification,
+    CommitteeNotification,
 )
 from app.services.escalation import recalculate_store_rating
 
@@ -65,7 +66,7 @@ PRODUCTS_DATA = [
 STORES_DATA = [
     # name, llc_name, tax_id, district, address, lat, lon, honest_rating, app_views, app_purchases
     ("Namuna Market", '"Namuna Market" MChJ', "309100001", "Chilonzor", "Chilonzor 6-mavze, Bunyodkor ko'chasi 14", 41.2872, 69.2064, 62, 1480, 312),
-    ("Halol Savdo", '"Halol Savdo Plus" MChJ', "309100002", "Chilonzor", "Chilonzor 5-mavze, Qatortol ko'chasi 8", 41.2841, 69.2008, 94, 1920, 540),
+    ("Adolat Savdo", '"Adolat Savdo Plus" MChJ', "309100002", "Chilonzor", "Chilonzor 5-mavze, Qatortol ko'chasi 8", 41.2841, 69.2008, 94, 1920, 540),
     ("Oqtepa Baraka", '"Oqtepa Baraka Savdo" MChJ', "309100003", "Chilonzor", "Chilonzor 7-mavze, Lutfiy ko'chasi 21", 41.2896, 69.1989, 91, 1650, 468),
     ("Zamin Fresh", '"Zamin Fresh Market" MChJ', "309100004", "Chilonzor", "Chilonzor 9-mavze, Cho'ponota 33", 41.2812, 69.2081, 88, 1340, 390),
     ("Yangi Mahalla Do'koni", '"Yangi Mahalla Savdo" XK', "309100005", "Chilonzor", "Chilonzor 3-mavze, Muqimiy 45", 41.2830, 69.2115, 85, 1180, 310),
@@ -85,7 +86,7 @@ STORES_DATA = [
     ("Sebzor Dasturxon", '"Sebzor Dasturxon" MChJ', "309100017", "Olmazor", "Sebzor 17-mavze", 41.3345, 69.2450, 88, 1280, 350),
     ("Beruniy Savdo", '"Beruniy Savdo Markazi" MChJ', "309100018", "Olmazor", "Beruniy ko'chasi 41", 41.3442, 69.2060, 81, 1020, 275),
     ("Qoraqamish Fresh", '"Qoraqamish Fresh" MChJ', "309100019", "Olmazor", "Qoraqamish 2/4", 41.3615, 69.2221, 71, 880, 175),
-    ("Chorsu Halol", '"Chorsu Halol Savdo" MChJ', "309100020", "Shayxontohur", "Navoiy ko'chasi 64", 41.3258, 69.2360, 93, 1740, 490),
+    ("Chorsu Adolat", '"Chorsu Adolat Savdo" MChJ', "309100020", "Shayxontohur", "Navoiy ko'chasi 64", 41.3258, 69.2360, 93, 1740, 490),
     ("Labzak Market", '"Labzak Market" MChJ', "309100021", "Shayxontohur", "Labzak ko'chasi 19", 41.3310, 69.2612, 85, 1150, 305),
     ("Ko'kcha Gastro", "\"Ko'kcha Gastro\" XK", "309100022", "Shayxontohur", "Ko'kcha Darvoza 112", 41.3195, 69.2145, 69, 790, 160),
     ("Shota Rustaveli Savdo", '"Rustaveli Savdo" MChJ', "309100023", "Yakkasaroy", "Shota Rustaveli 55", 41.2815, 69.2540, 91, 1510, 430),
@@ -188,6 +189,7 @@ def seed_database(db: Session, force_reset: bool = False) -> dict:
     if force_reset:
         # Delete rows in reverse FK order inside the active session (avoids SQLite drop_all lock)
         for model in (
+            CommitteeNotification,
             Notification,
             ShortageAlert,
             SearchEvent,
@@ -302,7 +304,7 @@ def seed_database(db: Session, force_reset: bool = False) -> dict:
             if st.id == namuna.id and p_code == "milk":
                 reg_price = 13200
                 disc_pct = 15
-            elif s_idx == 1 and p_code == "milk":  # Halol Savdo (Honest Price 94)
+            elif s_idx == 1 and p_code == "milk":  # Adolat Savdo (Fair Price 94)
                 reg_price = 12200
                 disc_pct = 5  # 11,590 UZS
             elif s_idx == 2 and p_code == "milk":  # Oqtepa Baraka (Honest Price 91)
@@ -435,7 +437,7 @@ def seed_database(db: Session, force_reset: bool = False) -> dict:
                 points=650,
                 receipt_code="SLQ-2026-88412",
                 amount_uzs=65000,
-                description_uz="Halol Savdo do'konida xarid keshbeki (Halol narx)",
+                description_uz="Adolat Savdo do'konida xarid keshbeki (Adolatli narx)",
                 created_at=now - timedelta(days=9),
             ),
             RewardTransaction(
@@ -445,7 +447,7 @@ def seed_database(db: Session, force_reset: bool = False) -> dict:
                 points=1100,
                 receipt_code="SLQ-2026-90144",
                 amount_uzs=110000,
-                description_uz="Oqtepa Baraka do'konida xarid keshbeki (Halol narx)",
+                description_uz="Oqtepa Baraka do'konida xarid keshbeki (Adolatli narx)",
                 created_at=now - timedelta(days=4),
             ),
             RewardTransaction(
@@ -455,7 +457,7 @@ def seed_database(db: Session, force_reset: bool = False) -> dict:
                 points=-300,
                 receipt_code=None,
                 amount_uzs=3000,
-                description_uz="Halol Savdo do'konida 3 000 so'm chegirmaga almashtirildi",
+                description_uz="Adolat Savdo do'konida 3 000 so'm chegirmaga almashtirildi",
                 created_at=now - timedelta(days=2),
             ),
         ]
@@ -470,9 +472,12 @@ def seed_database(db: Session, force_reset: bool = False) -> dict:
     ]
 
     # 8a. 12 historical complaints for Namuna Market within last 30 days
+    # 10 committee-escalated (days 2..14) -> decayed rating starts at ~77 (below 80 Adolatli narx),
+    # so +7 clean days restores it past 80+ cleanly during the live demo!
+    namuna_day_offsets = [1, 2, 3, 4, 5, 6, 7, 8, 10, 12, 14, 19]
     for i in range(12):
-        days_ago = 2 + int(i * 2.3)  # Spread evenly across days 2..27
-        created = now - timedelta(days=days_ago, hours=rng.randint(1, 12))
+        days_ago = namuna_day_offsets[i]
+        created = now - timedelta(days=days_ago, hours=rng.randint(1, 6))
         c_type, desc, d_stat, e_stat, findings, risk = complaint_templates[i % 3]
         if i == 0:
             # One recent open complaint in Namuna Market inbox for 3-day anonymous mediation demo
@@ -483,7 +488,7 @@ def seed_database(db: Session, force_reset: bool = False) -> dict:
             res_note = None
             res_photo = None
             res_at = None
-        elif i < 4:
+        elif i <= 5:
             status = "escalated"
             deadline = created + timedelta(hours=72)
             is_esc = True
@@ -491,7 +496,7 @@ def seed_database(db: Session, force_reset: bool = False) -> dict:
             res_note = None
             res_photo = None
             res_at = None
-        elif i < 8:
+        elif i <= 10:
             status = "warning_sent"
             deadline = created + timedelta(hours=72)
             is_esc = True
@@ -671,7 +676,7 @@ def seed_database(db: Session, force_reset: bool = False) -> dict:
         Notification(
             user_id=dilnoza.id,
             role_target="consumer",
-            message_uz="Xush kelibsiz, Dilnoza! Halol narx belgili do'konlardagi xaridlaringiz uchun keshbek ballari yig'ing.",
+            message_uz="Xush kelibsiz, Dilnoza! Adolatli narx belgili do'konlardagi xaridlaringiz uchun keshbek ballari yig'ing.",
             created_at=now - timedelta(hours=5),
         )
     )

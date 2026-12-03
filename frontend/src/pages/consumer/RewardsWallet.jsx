@@ -5,7 +5,7 @@ import { formatUzs } from '../../constants/uzbekistan';
 
 export default function RewardsWallet() {
   const [wallet, setWallet] = useState(null);
-  const [qrInput, setQrInput] = useState('SLQ-2026-HALOL-7741');
+  const [qrInput, setQrInput] = useState('SLQ-2026-FAIR-7741');
   const [scanResult, setScanResult] = useState(null);
   const [redeemResult, setRedeemResult] = useState(null);
   const [selectedPartner, setSelectedPartner] = useState('');
@@ -73,7 +73,7 @@ export default function RewardsWallet() {
         <div className="flex flex-wrap items-start justify-between gap-6">
           <div>
             <div className="text-[11px] uppercase tracking-wider text-emerald-400 font-semibold flex items-center gap-1.5">
-              <Wallet className="w-3.5 h-3.5" /> Halol Xarid Hamyoni · {wallet.user.display_name}
+              <Wallet className="w-3.5 h-3.5" /> Ishonchli Xarid Hamyoni · {wallet.user.display_name}
             </div>
             <div className="text-4xl font-extrabold tracking-tight mt-2 num">
               {wallet.user.points_balance.toLocaleString('ru-RU')}{' '}
@@ -112,7 +112,7 @@ export default function RewardsWallet() {
               <QrCode className="w-4 h-4 text-emerald-600" /> Xarid chekini skanerlash (Soliq QR)
             </h3>
             <p className="text-xs text-zinc-500 mt-0.5">
-              Faqat "Halol narx" (80+) do'konlaridagi xaridlar uchun keshbek beriladi.
+              Faqat "Adolatli narx" (80+) do'konlaridagi xaridlar uchun keshbek beriladi.
             </p>
           </div>
 
@@ -139,13 +139,13 @@ export default function RewardsWallet() {
               type="button"
               disabled={busy}
               onClick={() => {
-                const code = `SLQ-2026-HALOL-${Math.floor(1000 + Math.random() * 8999)}`;
+                const code = `SLQ-2026-FAIR-${Math.floor(1000 + Math.random() * 8999)}`;
                 setQrInput(code);
                 handleScan(code);
               }}
               className="inline-flex items-center gap-1.5 text-xs font-semibold px-3 py-1.5 rounded-lg bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 hover:opacity-90"
             >
-              <CheckCircle2 className="w-3.5 h-3.5" /> Demo: Halol Savdo (94)
+              <CheckCircle2 className="w-3.5 h-3.5" /> Demo: Adolat Savdo (94)
             </button>
             <button
               type="button"

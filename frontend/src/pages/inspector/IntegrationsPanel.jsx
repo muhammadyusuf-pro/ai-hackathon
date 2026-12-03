@@ -4,7 +4,7 @@ import { api } from '../../api/client';
 import { formatUzs } from '../../constants/uzbekistan';
 
 export default function IntegrationsPanel() {
-  const [qrCode, setQrCode] = useState('SLQ-2026-HALOL-7741');
+  const [qrCode, setQrCode] = useState('SLQ-2026-FAIR-7741');
   const [soliqRes, setSoliqRes] = useState(null);
 
   const [markCode, setMarkCode] = useState('UZ-MARK-YOG-EXP-003');

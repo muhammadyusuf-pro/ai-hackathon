@@ -15,6 +15,7 @@ import {
   MessageSquare,
   Sliders,
   Volume2,
+  Sparkles,
 } from 'lucide-react';
 import { api } from '../../api/client';
 import StorePricingPanel from './StorePricingPanel';
@@ -129,9 +130,22 @@ export default function StoreOwnerShell() {
     }
   };
 
+  const handleSimulateCleanDays = async (days = 7) => {
+    setBusyId(`clean-${days}`);
+    try {
+      const res = await api.simulateStoreCleanDays(storeId, days);
+      showToast(res.message_uz);
+      loadAll();
+    } catch (e) {
+      showToast(e.message);
+    } finally {
+      setBusyId(null);
+    }
+  };
+
   if (!dashboard) return <div className="p-6 text-sm text-slate-500">Do'kon paneli yuklanmoqda...</div>;
 
-  const { store, kpis } = dashboard;
+  const { store, kpis, rating_recovery: rec } = dashboard;
 
   return (
     <div className="space-y-5">
@@ -158,7 +172,7 @@ export default function StoreOwnerShell() {
           <div className="text-2xl font-extrabold">{kpis.honest_rating} / 100</div>
           <div className="text-[11px] font-semibold">
             {store.is_honest_price
-              ? 'Halol narx belgisi faol'
+              ? 'Adolatli narx belgisi faol'
               : `Faol shikoyatlar: ${kpis.complaints_30d} ta (80+ uchun kamaytiring)`}
           </div>
         </div>
@@ -192,6 +206,55 @@ export default function StoreOwnerShell() {
           <div className="text-2xl font-extrabold text-rose-600 mt-1">{kpis.open_complaints}</div>
         </div>
       </div>
+
+      {/* Rating Restoration Progress Card (30-Day Decay + 7-Day Clean Streak) */}
+      {rec && (
+        <div className="surface p-4 sm:p-5 space-y-3">
+          <div className="flex flex-wrap items-center justify-between gap-3">
+            <div>
+              <div className="text-[11px] font-semibold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">
+                Reytingni tiklash jarayoni (30 kunlik so'nish + 7 kunlik bonus)
+              </div>
+              <div className="text-sm font-bold text-zinc-950 dark:text-white mt-0.5 num">
+                Shikoyatsiz seriya: <strong>{rec.clean_days_streak} kun</strong> · Joriy bonus:{' '}
+                <strong className="text-emerald-600 dark:text-emerald-400">+{rec.streak_bonus} ball</strong> · So'nuvchi jarima:{' '}
+                <strong className="text-rose-600">-{rec.decayed_penalty}</strong>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              disabled={busyId === 'clean-7'}
+              onClick={() => handleSimulateCleanDays(7)}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold shadow-sm transition disabled:opacity-50"
+            >
+              <Sparkles className="w-3.5 h-3.5" />
+              {busyId === 'clean-7' ? 'Hisoblanmoqda...' : 'Demo: +7 shikoyatsiz kun'}
+            </button>
+          </div>
+
+          <div className="space-y-1.5">
+            <div className="h-2.5 w-full rounded-full bg-zinc-100 dark:bg-obsidian-800 overflow-hidden">
+              <div
+                style={{ width: `${rec.progress_pct}%` }}
+                className="h-full rounded-full bg-gradient-to-r from-emerald-500 to-teal-500 transition-all duration-500"
+              />
+            </div>
+            <div className="flex flex-wrap justify-between text-[11px] text-zinc-500 num">
+              <span>
+                {rec.days_to_next_bonus > 0
+                  ? `Keyingi +${rec.next_bonus_gain} ball bonusga (${rec.next_milestone_days}-kun): ${rec.days_to_next_bonus} kun qoldi`
+                  : "Maksimal 30 kunlik toza seriya bonusi (+10 ball) faol!"}
+              </span>
+              <span>
+                {store.is_honest_price
+                  ? "Adolatli narx (80+) faol"
+                  : `Adolatli narx (80+) gacha: ${80 - kpis.honest_rating} ball`}
+              </span>
+            </div>
+          </div>
+        </div>
+      )}
 
       {toast && (
         <div className="p-3.5 rounded-xl bg-emerald-50 border border-emerald-300 text-emerald-950 text-sm font-medium flex items-center gap-2">

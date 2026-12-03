@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 from app.config import UPLOAD_DIR
 from app.database import SessionLocal, get_db
 from app.seed import seed_database
-from app.routers import consumer, store_owner, inspector, integrations
+from app.routers import consumer, store_owner, inspector, integrations, forecast, ml_lab
 
 
 @asynccontextmanager
@@ -41,6 +41,8 @@ app.include_router(consumer.router)
 app.include_router(store_owner.router)
 app.include_router(inspector.router)
 app.include_router(integrations.router)
+app.include_router(forecast.router)
+app.include_router(ml_lab.router)
 
 
 @app.get("/api/health")

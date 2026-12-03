@@ -283,7 +283,7 @@ export default function ConsumerHome({ location, onRequestGeo, onStartComplaint 
           >
             <option value={0}>Reyting: Barchasi</option>
             <option value={70}>Reyting: 70+</option>
-            <option value={80}>Reyting: 80+ (Halol narx)</option>
+            <option value={80}>Reyting: 80+ (Adolatli narx)</option>
             <option value={90}>Reyting: 90+</option>
           </select>
 
@@ -369,7 +369,7 @@ export default function ConsumerHome({ location, onRequestGeo, onStartComplaint 
                         <span>·</span>
                         {st.is_honest_price ? (
                           <span className="inline-flex items-center gap-1 font-semibold text-emerald-700 dark:text-emerald-400">
-                            <ShieldCheck className="w-3.5 h-3.5" /> Halol narx {st.honest_rating}
+                            <ShieldCheck className="w-3.5 h-3.5" /> Adolatli narx {st.honest_rating}
                           </span>
                         ) : (
                           <span className="font-semibold text-rose-600 dark:text-rose-400">

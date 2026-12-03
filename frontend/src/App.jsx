@@ -5,15 +5,32 @@ import MizanLogo from './components/MizanLogo';
 import ConsumerShell from './pages/consumer/ConsumerShell';
 import StoreOwnerShell from './pages/store/StoreOwnerShell';
 import InspectorShell from './pages/inspector/InspectorShell';
+import JudgeMlLabModal from './components/JudgeMlLabModal';
 
 export default function App() {
   const [role, setRole] = useState('consumer'); // consumer | store | inspector
   const [resetting, setResetting] = useState(false);
   const [versionKey, setVersionKey] = useState(0);
+  const [mlLabOpen, setMlLabOpen] = useState(() => {
+    if (typeof window === 'undefined') return false;
+    const params = new URLSearchParams(window.location.search);
+    return params.get('demo') === 'ml' || window.location.hash === '#ml-lab';
+  });
   const [darkMode, setDarkMode] = useState(() => {
     if (typeof window === 'undefined') return false;
     return localStorage.getItem('mizan-theme') === 'dark';
   });
+
+  useEffect(() => {
+    const onKeyDown = (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.shiftKey && e.key.toLowerCase() === 'm') {
+        e.preventDefault();
+        setMlLabOpen((v) => !v);
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, []);
 
   useEffect(() => {
     const root = document.documentElement;
@@ -64,7 +81,7 @@ export default function App() {
                   </span>
                 </div>
                 <p className="text-[11px] text-zinc-500 dark:text-zinc-400 hidden sm:block">
-                  Shaffof narxlar va halol raqobat platformasi
+                  Shaffof narxlar va sog'lom raqobat platformasi
                 </p>
               </div>
             </div>
@@ -159,8 +176,20 @@ export default function App() {
       </main>
 
       <footer className="border-t border-zinc-200/70 dark:border-obsidian-800 py-4 px-4 text-center text-[11px] text-zinc-400 dark:text-zinc-500">
-        Mizan AI · Competition &amp; Consumer Protection AI Challenge 2026 (Toshkent) · Demo: sintetik ma'lumotlar
+        <span>
+          Mizan AI · Competition &amp; Consumer Protection AI Challenge 2026 (Toshkent) · Demo: sintetik ma'lumotlar
+        </span>
+        <button
+          type="button"
+          onClick={() => setMlLabOpen(true)}
+          title="Hakamlar uchun ML sinov oynasi (Ctrl+Shift+M)"
+          className="ml-2 text-zinc-300 dark:text-zinc-700 hover:text-zinc-500 dark:hover:text-zinc-400 transition select-none"
+        >
+          · ML Lab
+        </button>
       </footer>
+
+      <JudgeMlLabModal open={mlLabOpen} onClose={() => setMlLabOpen(false)} />
     </div>
   );
 }

@@ -1,20 +1,23 @@
 """
-Escalation & Complaint-Based Rating Engine for Mizan AI.
+Escalation & Complaint-Based Rating + Restoration Engine for Mizan AI.
 
-Mediation & Escalation Rules:
-1) Every complaint first goes PRIVATELY to the store's host for a 3-day (72h) mediation window.
-   - During these 3 days, consumer (anonymous) and store host can chat to resolve the issue.
-   - If they agree and the consumer cancels the complaint (`cancelled_by_agreement`),
-     nothing happens: it is NOT sent to the government / Business Ombudsman and does NOT lower store rating.
-2) A case is escalated to the Committee / Business Ombudsman ONLY when:
-   (a) They could not agree within 3 days (`sla_timeout_3d`)
-   (b) Repeat offence: 10+ active complaints in 30 days (`repeat_offence_30d`)
-   (c) Food safety hazard: expired food (`safety_expired_food`)
+1. 3-Day Private Mediation Window:
+   - Every complaint first goes privately to the store owner for 3 days (72h).
+   - While open in the 3-day window (`open_store`), it does NOT reduce the store rating.
+   - If resolved privately (`resolved_by_store`), cancelled by mutual agreement (`cancelled_by_agreement`),
+     or closed by the inspector as unfounded (`closed_unfounded`), penalty = 0.
 
-Store Rating Rule:
-- Rating (0–100) is calculated strictly from the store's active complaint count:
-  `rating = max(10, 100 - active_complaints_30d * 3)`
-- Complaints cancelled by mutual agreement or closed as unfounded do NOT count against rating.
+2. Penalty on Committee Escalation (30-Day Linear Time-Decay):
+   - Only complaints that reached the Committee (`escalated`, `warning_sent`, `inspection_scheduled`)
+     within the last 30 days reduce the rating.
+   - Each complaint starts at -3.0 pts on day 0 and decays smoothly to 0 over 30 days:
+       penalty(d) = 3.0 * max(0, 1 - d / 30)
+
+3. Clean-Streak Recovery Bonus:
+   - Consecutive complaint-free days (`clean_days_streak`) since the store's last Committee escalation:
+       7 days -> +2 pts | 14 days -> +4 pts | 21 days -> +6 pts | 28 days -> +8 pts | 30+ days -> +10 pts
+   - Any new Committee escalation resets `clean_days_streak` to 0.
+   - Final rating = round(clamp(100 - decayed_penalty + streak_bonus, 10, 100)).
 """
 from datetime import datetime, timedelta
 from sqlalchemy.orm import Session
@@ -23,6 +26,9 @@ from app.config import REPEAT_OFFENCE_THRESHOLD_30D
 from app.models import Complaint, Store
 
 NON_PENALTY_STATUSES = ("cancelled_by_agreement", "closed_unfounded")
+RATING_PENALTY_STATUSES = ("escalated", "warning_sent", "inspection_scheduled")
+DECAY_WINDOW_DAYS = 30.0
+BASE_PENALTY_PER_CASE = 3.0
 
 
 def count_store_complaints_30d(db: Session, store_id: int) -> int:
@@ -39,12 +45,83 @@ def count_store_complaints_30d(db: Session, store_id: int) -> int:
     )
 
 
+def _get_committee_complaints_30d(db: Session, store_id: int) -> list[Complaint]:
+    since = datetime.utcnow() - timedelta(days=30)
+    return (
+        db.query(Complaint)
+        .filter(
+            Complaint.store_id == store_id,
+            Complaint.created_at >= since,
+            Complaint.status.in_(RATING_PENALTY_STATUSES),
+        )
+        .order_by(Complaint.created_at.desc())
+        .all()
+    )
+
+
+def count_escalated_complaints_30d(db: Session, store_id: int) -> int:
+    return len(_get_committee_complaints_30d(db, store_id))
+
+
+def _streak_bonus_points(clean_days: int) -> int:
+    if clean_days >= 30:
+        return 10
+    return (clean_days // 7) * 2
+
+
+def get_store_rating_breakdown(db: Session, store_id: int) -> dict:
+    """Computes full rating breakdown: 30-day decayed penalty + 7-day clean-streak recovery bonus."""
+    now = datetime.utcnow()
+    cases = _get_committee_complaints_30d(db, store_id)
+
+    decayed_penalty = 0.0
+    most_recent_age_days = 30.0
+
+    for c in cases:
+        age_days = max(0.0, (now - c.created_at).total_seconds() / 86400.0)
+        if age_days < most_recent_age_days:
+            most_recent_age_days = age_days
+        if age_days < DECAY_WINDOW_DAYS:
+            decayed_penalty += BASE_PENALTY_PER_CASE * (1.0 - age_days / DECAY_WINDOW_DAYS)
+
+    clean_days_streak = 30 if not cases else min(30, int(most_recent_age_days))
+    streak_bonus = _streak_bonus_points(clean_days_streak)
+
+    raw_rating = 100.0 - decayed_penalty + streak_bonus
+    rating = int(round(max(10.0, min(100.0, raw_rating))))
+
+    # Next milestone progress (7 -> 14 -> 21 -> 28 -> 30)
+    if clean_days_streak >= 30:
+        next_milestone = 30
+        days_to_next = 0
+        progress_pct = 100
+        next_bonus_gain = 0
+    elif clean_days_streak >= 28:
+        next_milestone = 30
+        days_to_next = 30 - clean_days_streak
+        progress_pct = int(round((clean_days_streak / 30.0) * 100))
+        next_bonus_gain = 2
+    else:
+        next_milestone = ((clean_days_streak // 7) + 1) * 7
+        days_in_cycle = clean_days_streak % 7
+        days_to_next = 7 - days_in_cycle
+        progress_pct = int(round((days_in_cycle / 7.0) * 100))
+        next_bonus_gain = 2
+
+    return {
+        "rating": rating,
+        "committee_complaints_30d": len(cases),
+        "decayed_penalty": round(decayed_penalty, 1),
+        "clean_days_streak": clean_days_streak,
+        "streak_bonus": streak_bonus,
+        "next_milestone_days": next_milestone,
+        "days_to_next_bonus": days_to_next,
+        "next_bonus_gain": next_bonus_gain,
+        "progress_pct": progress_pct,
+    }
+
+
 def evaluate_escalation(db: Session, complaint: Complaint, respect_3day_grace: bool = True) -> list[str]:
-    """
-    Evaluates statutory escalation triggers.
-    If `respect_3day_grace` is True for a brand-new complaint, non-safety/non-repeat cases stay
-    strictly private with the store for 3 days before reaching Committee / Business Ombudsman.
-    """
     if complaint.status in NON_PENALTY_STATUSES:
         complaint.is_escalated = False
         complaint.escalation_reasons = []
@@ -52,7 +129,6 @@ def evaluate_escalation(db: Session, complaint: Complaint, respect_3day_grace: b
 
     reasons = list(complaint.escalation_reasons or [])
 
-    # (a) 3-day (72h) mediation window expired without agreement
     if (
         complaint.status == "open_store"
         and complaint.store_deadline_at <= datetime.utcnow()
@@ -60,20 +136,16 @@ def evaluate_escalation(db: Session, complaint: Complaint, respect_3day_grace: b
     ):
         reasons.append("sla_timeout_3d")
 
-    # (b) Repeat offence: 10+ active complaints in 30 days
     recent_count = count_store_complaints_30d(db, complaint.store_id)
     if recent_count >= REPEAT_OFFENCE_THRESHOLD_30D and "repeat_offence_30d" not in reasons:
         reasons.append("repeat_offence_30d")
 
-    # (c) Food safety hazard: expired food
     if (
         (complaint.complaint_type == "expired_product" or complaint.ai_expiry_status == "expired")
         and "safety_expired_food" not in reasons
     ):
         reasons.append("safety_expired_food")
 
-    # During active 3-day window, if only normal complaint (no timeout, no repeat, no expired food),
-    # it stays strictly private with the store.
     if reasons:
         complaint.is_escalated = True
         complaint.escalation_reasons = reasons
@@ -84,7 +156,7 @@ def evaluate_escalation(db: Session, complaint: Complaint, respect_3day_grace: b
 
 
 def sync_overdue_complaints(db: Session) -> int:
-    """Checks open complaints whose 3-day mediation timer elapsed without agreement and escalates them."""
+    """Checks open complaints whose 3-day mediation timer elapsed, escalates them, and updates store ratings."""
     now = datetime.utcnow()
     overdue = (
         db.query(Complaint)
@@ -92,6 +164,7 @@ def sync_overdue_complaints(db: Session) -> int:
         .all()
     )
     count = 0
+    affected_stores = set()
     for c in overdue:
         reasons = list(c.escalation_reasons or [])
         if "sla_timeout_3d" not in reasons:
@@ -99,21 +172,23 @@ def sync_overdue_complaints(db: Session) -> int:
         c.escalation_reasons = reasons
         c.is_escalated = True
         c.status = "escalated"
+        affected_stores.add(c.store_id)
         count += 1
     if count:
+        for sid in affected_stores:
+            recalculate_store_rating(db, sid)
         db.commit()
     return count
 
 
 def recalculate_store_rating(db: Session, store_id: int) -> int:
     """
-    Calculates store rating (0–100) strictly according to the number of active complaints
-    (last 30 days). Cancelled-by-agreement and unfounded complaints do not reduce the rating.
+    Calculates and persists store rating (10–100) using 30-day penalty time-decay
+    plus 7-day clean-streak recovery bonus.
     """
     store = db.query(Store).filter(Store.id == store_id).first()
     if not store:
         return 0
-    active_count = count_store_complaints_30d(db, store_id)
-    new_rating = max(10, min(100, 100 - active_count * 3))
-    store.honest_rating = new_rating
-    return new_rating
+    breakdown = get_store_rating_breakdown(db, store_id)
+    store.honest_rating = breakdown["rating"]
+    return store.honest_rating

@@ -10,7 +10,7 @@ router = APIRouter(prefix="/api/integrations", tags=["Mock Government Integratio
 
 
 class SoliqVerifyRequest(BaseModel):
-    qr_code: str = "SLQ-2026-HALOL-7741"
+    qr_code: str = "SLQ-2026-FAIR-7741"
     store_id: Optional[int] = None
 
 

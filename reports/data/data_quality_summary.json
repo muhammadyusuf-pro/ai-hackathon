@@ -1,0 +1,391 @@
+{
+  "status": "completed",
+  "total_rows": 92978,
+  "valid_price_rows": 80518,
+  "missing_price_rows": 12460,
+  "missing_rate_pct": 13.4,
+  "duplicate_rows": 0,
+  "distinct_products": 38,
+  "distinct_regions": 15,
+  "distinct_market_types": [
+    "markets",
+    "markets_and_stores",
+    "stores"
+  ],
+  "date_min": "2013-01-01",
+  "date_max": "2026-10-01",
+  "inconsistent_units_by_product": {},
+  "dq_classification_counts": {
+    "valid_observation": 75700,
+    "possible_data_error": 12959,
+    "unresolved_anomaly": 4319
+  },
+  "series_with_missing_months_count": 157,
+  "missing_months_examples": [
+    {
+      "product": "apple",
+      "region": "Republic of Uzbekistan",
+      "market_type": "markets",
+      "missing_month_count": 36,
+      "sample_missing_months": [
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06"
+      ]
+    },
+    {
+      "product": "barley",
+      "region": "Andijan",
+      "market_type": "markets",
+      "missing_month_count": 22,
+      "sample_missing_months": [
+        "2013-07",
+        "2013-08",
+        "2013-10",
+        "2013-11",
+        "2013-12",
+        "2014-01"
+      ]
+    },
+    {
+      "product": "barley",
+      "region": "Republic of Uzbekistan",
+      "market_type": "markets",
+      "missing_month_count": 36,
+      "sample_missing_months": [
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06"
+      ]
+    },
+    {
+      "product": "barley",
+      "region": "Tashkent City",
+      "market_type": "markets",
+      "missing_month_count": 5,
+      "sample_missing_months": [
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05"
+      ]
+    },
+    {
+      "product": "beef",
+      "region": "Republic of Uzbekistan",
+      "market_type": "markets",
+      "missing_month_count": 36,
+      "sample_missing_months": [
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06"
+      ]
+    },
+    {
+      "product": "bell_pepper",
+      "region": "Andijan",
+      "market_type": "markets",
+      "missing_month_count": 15,
+      "sample_missing_months": [
+        "2014-01",
+        "2014-02",
+        "2014-03",
+        "2014-04",
+        "2015-02",
+        "2015-03"
+      ]
+    },
+    {
+      "product": "bell_pepper",
+      "region": "Bukhara",
+      "market_type": "markets",
+      "missing_month_count": 27,
+      "sample_missing_months": [
+        "2014-01",
+        "2014-02",
+        "2014-03",
+        "2014-04",
+        "2014-05",
+        "2015-01"
+      ]
+    },
+    {
+      "product": "bell_pepper",
+      "region": "Fergana",
+      "market_type": "markets",
+      "missing_month_count": 20,
+      "sample_missing_months": [
+        "2014-01",
+        "2014-02",
+        "2014-03",
+        "2014-04",
+        "2015-02",
+        "2015-03"
+      ]
+    },
+    {
+      "product": "bell_pepper",
+      "region": "Jizzakh",
+      "market_type": "markets",
+      "missing_month_count": 14,
+      "sample_missing_months": [
+        "2014-01",
+        "2014-02",
+        "2014-03",
+        "2014-04",
+        "2015-01",
+        "2015-02"
+      ]
+    },
+    {
+      "product": "bell_pepper",
+      "region": "Kashkadarya",
+      "market_type": "markets",
+      "missing_month_count": 25,
+      "sample_missing_months": [
+        "2014-01",
+        "2014-02",
+        "2014-03",
+        "2014-04",
+        "2015-01",
+        "2015-02"
+      ]
+    },
+    {
+      "product": "bell_pepper",
+      "region": "Khorezm",
+      "market_type": "markets",
+      "missing_month_count": 21,
+      "sample_missing_months": [
+        "2014-01",
+        "2014-02",
+        "2014-03",
+        "2014-04",
+        "2014-05",
+        "2014-12"
+      ]
+    },
+    {
+      "product": "bell_pepper",
+      "region": "Namangan",
+      "market_type": "markets",
+      "missing_month_count": 19,
+      "sample_missing_months": [
+        "2014-01",
+        "2014-02",
+        "2014-03",
+        "2014-04",
+        "2015-01",
+        "2015-02"
+      ]
+    },
+    {
+      "product": "bell_pepper",
+      "region": "Navoi",
+      "market_type": "markets",
+      "missing_month_count": 15,
+      "sample_missing_months": [
+        "2014-01",
+        "2014-02",
+        "2014-03",
+        "2014-04",
+        "2015-01",
+        "2015-02"
+      ]
+    },
+    {
+      "product": "bell_pepper",
+      "region": "Republic of Karakalpakstan",
+      "market_type": "markets",
+      "missing_month_count": 19,
+      "sample_missing_months": [
+        "2014-01",
+        "2014-02",
+        "2014-03",
+        "2014-04",
+        "2015-01",
+        "2015-02"
+      ]
+    },
+    {
+      "product": "bell_pepper",
+      "region": "Republic of Uzbekistan",
+      "market_type": "markets",
+      "missing_month_count": 36,
+      "sample_missing_months": [
+        "2023-01",
+        "2023-02",
+        "2023-03",
+        "2023-04",
+        "2023-05",
+        "2023-06"
+      ]
+    }
+  ],
+  "source_coverage": [
+    {
+      "source_indicator_code": "sdmx_data_1308",
+      "rows": 2146,
+      "valid_rows": 2141,
+      "start_date": "2022-01",
+      "end_date": "2026-10",
+      "products": 37,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_1327",
+      "rows": 814,
+      "valid_rows": 811,
+      "start_date": "2022-01",
+      "end_date": "2026-10",
+      "products": 37,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_1329",
+      "rows": 2204,
+      "valid_rows": 2170,
+      "start_date": "2022-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3771",
+      "rows": 6308,
+      "valid_rows": 5424,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3772",
+      "rows": 6308,
+      "valid_rows": 5457,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3773",
+      "rows": 6308,
+      "valid_rows": 5446,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3774",
+      "rows": 6308,
+      "valid_rows": 5360,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3775",
+      "rows": 6308,
+      "valid_rows": 5461,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3776",
+      "rows": 6308,
+      "valid_rows": 5437,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3777",
+      "rows": 6308,
+      "valid_rows": 5440,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3778",
+      "rows": 6308,
+      "valid_rows": 5393,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3779",
+      "rows": 6142,
+      "valid_rows": 5222,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 37,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3780",
+      "rows": 6142,
+      "valid_rows": 5148,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 37,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3781",
+      "rows": 6308,
+      "valid_rows": 5437,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3782",
+      "rows": 6308,
+      "valid_rows": 5455,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3783",
+      "rows": 6308,
+      "valid_rows": 5499,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 38,
+      "regions": 1
+    },
+    {
+      "source_indicator_code": "sdmx_data_3784",
+      "rows": 6142,
+      "valid_rows": 5217,
+      "start_date": "2013-01",
+      "end_date": "2026-10",
+      "products": 37,
+      "regions": 1
+    }
+  ],
+  "flagged_anomaly_count": 17278
+}

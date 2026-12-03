@@ -1,0 +1,3 @@
+region,samples,mae_uzs,rmse_uzs,wape_pct,r2
+Samarkand,30,0.0,0.0,0.0,1.0
+Tashkent City,30,0.0,0.0,0.0,1.0

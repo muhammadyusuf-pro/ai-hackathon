@@ -73,6 +73,12 @@ export const api = {
 
   // Store Owner
   getStoreDashboard: (storeId = 1) => request(`/api/store/${storeId}/dashboard`),
+  simulateStoreCleanDays: (storeId = 1, days = 7) =>
+    request(`/api/store/${storeId}/rating/simulate-clean-days`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ days }),
+    }),
   getStoreComplaints: (storeId = 1) => request(`/api/store/${storeId}/complaints`),
   sendStoreChat: (storeId, complaintId, messageUz) =>
     request(`/api/store/${storeId}/complaints/${complaintId}/messages`, {
@@ -127,6 +133,29 @@ export const api = {
     }),
   getInspectorAnalytics: () =>
     request('/api/inspector/analytics/overview', { headers: { 'X-API-Key': INSPECTOR_API_KEY } }),
+  getCommitteeNotifications: (category = 'all', unreadOnly = false) => {
+    const q = new URLSearchParams();
+    if (category && category !== 'all') q.set('category', category);
+    if (unreadOnly) q.set('unread_only', 'true');
+    const qs = q.toString();
+    return request(`/api/inspector/notifications${qs ? `?${qs}` : ''}`, {
+      headers: { 'X-API-Key': INSPECTOR_API_KEY },
+    });
+  },
+  markCommitteeNotificationRead: (notifId) =>
+    request(`/api/inspector/notifications/${notifId}/read`, {
+      method: 'POST',
+      headers: { 'X-API-Key': INSPECTOR_API_KEY },
+    }),
+  markAllCommitteeNotificationsRead: () =>
+    request('/api/inspector/notifications/read-all', {
+      method: 'POST',
+      headers: { 'X-API-Key': INSPECTOR_API_KEY },
+    }),
+  getInspectorDiscountAudit: (windowDays = 30) =>
+    request(`/api/inspector/discount-audit?window_days=${windowDays}`, {
+      headers: { 'X-API-Key': INSPECTOR_API_KEY },
+    }),
   downloadAnalyticsCsv: async () => {
     const res = await fetch('/api/inspector/analytics/export-csv', {
       headers: { 'X-API-Key': INSPECTOR_API_KEY },
@@ -156,6 +185,58 @@ export const api = {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ marking_code: markingCode }),
+    }),
+
+  // Official SIAT ML Price & Inflation Forecasting (Phase 8)
+  getForecastStatus: () => request('/api/v1/forecast/status'),
+  postForecast: (payload) =>
+    request('/api/v1/forecast', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    }),
+  getForecastTrajectory: (product, region, marketType = 'markets_and_stores') =>
+    request(
+      `/api/v1/forecast/trajectory?product=${encodeURIComponent(product)}&region=${encodeURIComponent(region)}&market_type=${encodeURIComponent(marketType)}`
+    ),
+  getCommitteeInflationOutlook: (horizon = 1) =>
+    request(`/api/v1/forecast/committee-outlook?horizon=${horizon}`),
+
+  // Hidden Judge ML Lab (interactive custom-input verification for all 4 ML models)
+  getMlLabMetadata: () => request('/api/ml-lab/metadata'),
+  getMlLabSeriesDefaults: (product, region, marketType = 'markets') =>
+    request(
+      `/api/ml-lab/series-defaults?product=${encodeURIComponent(product)}&region=${encodeURIComponent(region)}&market_type=${encodeURIComponent(marketType)}`
+    ),
+  runIsolationForestLab: (payload) =>
+    request('/api/ml-lab/isolation-forest', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    }),
+  runDbscanLab: (payload) =>
+    request('/api/ml-lab/dbscan', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    }),
+  runLassoPriceLab: (payload) =>
+    request('/api/ml-lab/lasso-price', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    }),
+  runLassoInflationLab: (payload) =>
+    request('/api/ml-lab/lasso-inflation', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    }),
+  runFakeDiscountLab: (payload) =>
+    request('/api/ml-lab/fake-discount', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
     }),
 
   // Demo reset

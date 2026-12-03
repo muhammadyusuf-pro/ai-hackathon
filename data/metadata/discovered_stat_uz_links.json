@@ -1,0 +1,1445 @@
+{
+  "page_url": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2",
+  "discovered_at_utc": "2026-12-03T07:27:00.568343+00:00",
+  "raw_link_count": 317,
+  "unique_dataset_count": 80,
+  "datasets": [
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1285",
+      "title": "mprop=\"headline\"> Narxlar va indekslar Iste'mol narxlari statistikasi Iste'mol narxlari indeksi dinamikasi, (o'tgan oyga nisbatan) 06/02/2024 <a href=\"",
+      "context": "mprop=\"headline\"> Narxlar va indekslar Iste'mol narxlari statistikasi Iste'mol narxlari indeksi dinamikasi, (o'tgan oyga nisbatan) 06/02/2024 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1285.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1285.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1285.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1285.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1285.json",
+      "preferred_format": "json",
+      "category": "official_cpi",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1285",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1286",
+      "title": "Iste'mol narxlari indeksi dinamikasi, MIIT-2018 bo'yicha (o'tgan oyga nisbatan) 05/11/2026 <a href=\"",
+      "context": "Iste'mol narxlari indeksi dinamikasi, MIIT-2018 bo'yicha (o'tgan oyga nisbatan) 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1286.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1286.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1286.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1286.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1286.json",
+      "preferred_format": "json",
+      "category": "official_cpi",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1286",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1287",
+      "title": "Iste'mol narxlari indeksi, salmoq vaznlar dinamikasi 15/02/2024 <a href=\"",
+      "context": "Iste'mol narxlari indeksi, salmoq vaznlar dinamikasi 15/02/2024 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1287.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1287.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1287.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1287.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1287.json",
+      "preferred_format": "json",
+      "category": "official_cpi",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1287",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1288",
+      "title": "Iste'mol narxlari indeksi, MIIT-2018 bo'yicha, salmoq vaznlar dinamikasi 05/03/2026 <a href=\"",
+      "context": "Iste'mol narxlari indeksi, MIIT-2018 bo'yicha, salmoq vaznlar dinamikasi 05/03/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1288.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1288.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1288.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1288.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1288.json",
+      "preferred_format": "json",
+      "category": "official_cpi",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1288",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1289",
+      "title": "Iste'mol narxlari indeksi (turlari bo'yicha) yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 12/07/2023 <a href=\"",
+      "context": "Iste'mol narxlari indeksi (turlari bo'yicha) yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 12/07/2023 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1289.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1289.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1289.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1289.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1289.json",
+      "preferred_format": "json",
+      "category": "official_cpi",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1289",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1290",
+      "title": "Iste'mol narxlari indeksi (turlari bo'yicha) yillik dinamikasi, MIIT-2018 bo'yicha (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Iste'mol narxlari indeksi (turlari bo'yicha) yillik dinamikasi, MIIT-2018 bo'yicha (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1290.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1290.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1290.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1290.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1290.json",
+      "preferred_format": "json",
+      "category": "official_cpi",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1290",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1291",
+      "title": "Iste'mol narxlari indeksi (turlari bo'yicha) yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 12/07/2023 <a href=\"",
+      "context": "Iste'mol narxlari indeksi (turlari bo'yicha) yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 12/07/2023 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1291.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1291.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1291.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1291.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1291.json",
+      "preferred_format": "json",
+      "category": "official_cpi",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1291",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1292",
+      "title": "Iste'mol narxlari indeksi (turlari bo'yicha) yillik dinamikasi, MIIT-2018 bo'yicha (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Iste'mol narxlari indeksi (turlari bo'yicha) yillik dinamikasi, MIIT-2018 bo'yicha (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1292.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1292.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1292.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1292.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1292.json",
+      "preferred_format": "json",
+      "category": "official_cpi",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1292",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4585",
+      "title": "O'zbekiston Respublikasi bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "O'zbekiston Respublikasi bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4585.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4585.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4585.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4585.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4585.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_4585",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4586",
+      "title": "Qoraqalpog'iston Respublikasi bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Qoraqalpog'iston Respublikasi bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4586.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4586.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4586.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4586.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4586.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Karakalpakstan",
+      "indicator_code": "sdmx_data_4586",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4587",
+      "title": "Andijon viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Andijon viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4587.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4587.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4587.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4587.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4587.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Andijan",
+      "indicator_code": "sdmx_data_4587",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4588",
+      "title": "Buxoro viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Buxoro viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4588.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4588.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4588.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4588.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4588.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Bukhara",
+      "indicator_code": "sdmx_data_4588",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4589",
+      "title": "Jizzax viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Jizzax viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4589.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4589.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4589.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4589.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4589.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Jizzakh",
+      "indicator_code": "sdmx_data_4589",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4590",
+      "title": "Navoiy viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Navoiy viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4590.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4590.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4590.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4590.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4590.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Navoi",
+      "indicator_code": "sdmx_data_4590",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4591",
+      "title": "Qashqadaryo viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Qashqadaryo viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4591.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4591.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4591.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4591.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4591.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Kashkadarya",
+      "indicator_code": "sdmx_data_4591",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4592",
+      "title": "Namangan viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Namangan viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4592.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4592.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4592.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4592.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4592.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Namangan",
+      "indicator_code": "sdmx_data_4592",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4593",
+      "title": "Samarqand viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Samarqand viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4593.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4593.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4593.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4593.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4593.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Samarkand",
+      "indicator_code": "sdmx_data_4593",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4594",
+      "title": "Surxondaryo viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Surxondaryo viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4594.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4594.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4594.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4594.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4594.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Surkhandarya",
+      "indicator_code": "sdmx_data_4594",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4595",
+      "title": "Sirdaryo viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Sirdaryo viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4595.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4595.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4595.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4595.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4595.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Syrdarya",
+      "indicator_code": "sdmx_data_4595",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4596",
+      "title": "Toshkent viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Toshkent viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4596.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4596.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4596.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4596.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4596.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Tashkent Region",
+      "indicator_code": "sdmx_data_4596",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4597",
+      "title": "Farg'ona viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Farg'ona viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4597.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4597.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4597.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4597.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4597.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Fergana",
+      "indicator_code": "sdmx_data_4597",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4598",
+      "title": "Xorazm viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Xorazm viloyati bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4598.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4598.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4598.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4598.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4598.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Khorezm",
+      "indicator_code": "sdmx_data_4598",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4599",
+      "title": "Toshkent shahri bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "context": "Toshkent shahri bo'yicha barcha tovar va xizmatlar narxlari indeksi, o'tgan oyga nisbatan 05/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4599.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4599.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4599.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4599.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4599.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Tashkent City",
+      "indicator_code": "sdmx_data_4599",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3003",
+      "title": "Ist'emol narxlari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Ist'emol narxlari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3003.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3003.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3003.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3003.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3003.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_3003",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4500",
+      "title": "O'zbekiston Respublikasi bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "O'zbekiston Respublikasi bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4500.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4500.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4500.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4500.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4500.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_4500",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4501",
+      "title": "Qoraqalpog'iston Respublukasi bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Qoraqalpog'iston Respublukasi bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4501.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4501.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4501.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4501.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4501.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Karakalpakstan",
+      "indicator_code": "sdmx_data_4501",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4502",
+      "title": "Andijon viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Andijon viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4502.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4502.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4502.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4502.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4502.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Andijan",
+      "indicator_code": "sdmx_data_4502",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4503",
+      "title": "Buxoro viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Buxoro viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4503.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4503.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4503.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4503.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4503.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Bukhara",
+      "indicator_code": "sdmx_data_4503",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4504",
+      "title": "Jizzax viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Jizzax viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4504.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4504.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4504.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4504.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4504.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Jizzakh",
+      "indicator_code": "sdmx_data_4504",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4505",
+      "title": "Qashqadaryo viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Qashqadaryo viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4505.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4505.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4505.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4505.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4505.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Kashkadarya",
+      "indicator_code": "sdmx_data_4505",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4506",
+      "title": "Navoiy viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Navoiy viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4506.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4506.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4506.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4506.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4506.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Navoi",
+      "indicator_code": "sdmx_data_4506",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4507",
+      "title": "Namangan viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Namangan viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4507.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4507.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4507.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4507.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4507.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Namangan",
+      "indicator_code": "sdmx_data_4507",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4508",
+      "title": "Samarqand viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Samarqand viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4508.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4508.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4508.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4508.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4508.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Samarkand",
+      "indicator_code": "sdmx_data_4508",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4509",
+      "title": "Surxondaryo viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Surxondaryo viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4509.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4509.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4509.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4509.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4509.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Surkhandarya",
+      "indicator_code": "sdmx_data_4509",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4510",
+      "title": "Sirdaryo viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Sirdaryo viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4510.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4510.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4510.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4510.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4510.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Syrdarya",
+      "indicator_code": "sdmx_data_4510",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4511",
+      "title": "Toshkent viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Toshkent viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4511.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4511.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4511.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4511.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4511.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Tashkent Region",
+      "indicator_code": "sdmx_data_4511",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4512",
+      "title": "Farg'ona viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Farg'ona viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4512.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4512.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4512.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4512.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4512.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Fergana",
+      "indicator_code": "sdmx_data_4512",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4513",
+      "title": "Xorazm viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Xorazm viloyati bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4513.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4513.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4513.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4513.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4513.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Khorezm",
+      "indicator_code": "sdmx_data_4513",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4514",
+      "title": "Toshkent shahri bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "context": "Toshkent shahri bo'yicha ijtimoiy muhim turdagi iste'mol tovarlari (xizmatlari) narxlar indeksi, o'tgan oyga nisbatan 09/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4514.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4514.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4514.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4514.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_4514.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Tashkent City",
+      "indicator_code": "sdmx_data_4514",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1294",
+      "title": "Ishlab chiqaruvchilar narxlari statistikasi Tashish xizmatlari tariflari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Ishlab chiqaruvchilar narxlari statistikasi Tashish xizmatlari tariflari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1294.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1294.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1294.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1294.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1294.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1294",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1295",
+      "title": "Tashish xizmatlari tariflari indeksi yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Tashish xizmatlari tariflari indeksi yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1295.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1295.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1295.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1295.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1295.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1295",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1296",
+      "title": "Aloqa xizmatlari tariflari indeksi dinamikasi (o'tgan oyga nisbatan) 16/11/2026 <a href=\"",
+      "context": "Aloqa xizmatlari tariflari indeksi dinamikasi (o'tgan oyga nisbatan) 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1296.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1296.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1296.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1296.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1296.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1296",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1297",
+      "title": "Aloqa xizmati tariflari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Aloqa xizmati tariflari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1297.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1297.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1297.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1297.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1297.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1297",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1298",
+      "title": "Aloqa xizmati tariflari indeksi yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Aloqa xizmati tariflari indeksi yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1298.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1298.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1298.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1298.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1298.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1298",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1301",
+      "title": "Asosiy kapitalga kiritilgan investitsiyalar va qurilish ishlari bo'yicha narxlar indeksi dinamikasi (o'tgan oyga nisbatan) 16/11/2026 <a href=\"",
+      "context": "Asosiy kapitalga kiritilgan investitsiyalar va qurilish ishlari bo'yicha narxlar indeksi dinamikasi (o'tgan oyga nisbatan) 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1301.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1301.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1301.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1301.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1301.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1301",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1302",
+      "title": "Asosiy kapitalga kiritilgan investitsiyalar va qurilish ishlari bo'yicha narxlar indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Asosiy kapitalga kiritilgan investitsiyalar va qurilish ishlari bo'yicha narxlar indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1302.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1302.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1302.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1302.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1302.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1302",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1303",
+      "title": "Asosiy kapitalga kiritilgan investitsiyalar va qurilish ishlari bo'yicha narxlar indeksi yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Asosiy kapitalga kiritilgan investitsiyalar va qurilish ishlari bo'yicha narxlar indeksi yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1303.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1303.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1303.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1303.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1303.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1303",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1305",
+      "title": "Uy-joylarning narxlari indeksi dinamikasi (o'tgan chorakka nisbatan) 09/04/2026 <a href=\"",
+      "context": "Uy-joylarning narxlari indeksi dinamikasi (o'tgan chorakka nisbatan) 09/04/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1305.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1305.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1305.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1305.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1305.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1305",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1306",
+      "title": "gis Birlamchi uy-joy bozorida narxlar indeksi dinamikasi (o'tgan chorakka nisbatan) 09/04/2026 <a href=\"",
+      "context": "gis Birlamchi uy-joy bozorida narxlar indeksi dinamikasi (o'tgan chorakka nisbatan) 09/04/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1306.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1306.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1306.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1306.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1306.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "markets",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1306",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1307",
+      "title": "gis Ikkilamchi uy-joy bozorida narxlar indeksi dinamikasi (o'tgan chorakka nisbatan) 09/04/2026 <a href=\"",
+      "context": "gis Ikkilamchi uy-joy bozorida narxlar indeksi dinamikasi (o'tgan chorakka nisbatan) 09/04/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1307.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1307.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1307.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1307.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1307.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "markets",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1307",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1314",
+      "title": "gis Eksport narxlari indeksi dinamikasi (o'tgan oyga nisbatan) 31/10/2026 <a href=\"",
+      "context": "gis Eksport narxlari indeksi dinamikasi (o'tgan oyga nisbatan) 31/10/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1314.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1314.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1314.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1314.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1314.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1314",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1320",
+      "title": "Import narxlari indeksi dinamikasi (o'tgan oyga nisbatan) 31/10/2026 <a href=\"",
+      "context": "Import narxlari indeksi dinamikasi (o'tgan oyga nisbatan) 31/10/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1320.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1320.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1320.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1320.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1320.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1320",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1321",
+      "title": "Eksport narxlari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 02/02/2026 <a href=\"",
+      "context": "Eksport narxlari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 02/02/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1321.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1321.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1321.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1321.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1321.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1321",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1323",
+      "title": "Import narxlari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 02/02/2026 <a href=\"",
+      "context": "Import narxlari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 02/02/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1323.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1323.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1323.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1323.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1323.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1323",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1576",
+      "title": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi, salmoq vaznlar dinamikasi 05/03/2026 <a href=\"",
+      "context": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi, salmoq vaznlar dinamikasi 05/03/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1576.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1576.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1576.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1576.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1576.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1576",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1577",
+      "title": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1577.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1577.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1577.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1577.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1577.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1577",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1578",
+      "title": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1578.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1578.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1578.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1578.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1578.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1578",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1579",
+      "title": "Tashish xizmatlari tariflari indeksi dinamikasi (o'tgan oyga nisbatan) 16/11/2026 <a href=\"",
+      "context": "Tashish xizmatlari tariflari indeksi dinamikasi (o'tgan oyga nisbatan) 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1579.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1579.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1579.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1579.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1579.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1579",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1581",
+      "title": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi dinamikasi (o'tgan oyga nisbatan) 16/11/2026 <a href=\"",
+      "context": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi dinamikasi (o'tgan oyga nisbatan) 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1581.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1581.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1581.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1581.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1581.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1581",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2959",
+      "title": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi (turlari bo'yicha) yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi (turlari bo'yicha) yillik dinamikasi (o'tgan yilning dekabr oyiga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2959.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2959.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2959.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2959.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2959.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_2959",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2960",
+      "title": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi (turlari bo'yicha) yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "context": "Sanoat mahsulotlari ishlab chiqaruvchilar narxlari indeksi (turlari bo'yicha) yillik dinamikasi (o'tgan yilning mos davriga nisbatan) 16/01/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2960.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2960.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2960.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2960.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2960.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_2960",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2961",
+      "title": "Qishloq, o'rmon va baliqchilik xo'jaligi mahsulotlari ishlab chiqaruvchilar narxlari indeksi dinamikasi (o'tgan chorakka nisbatan) 10/07/2026 <a href=\"",
+      "context": "Qishloq, o'rmon va baliqchilik xo'jaligi mahsulotlari ishlab chiqaruvchilar narxlari indeksi dinamikasi (o'tgan chorakka nisbatan) 10/07/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2961.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2961.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2961.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2961.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_2961.json",
+      "preferred_format": "json",
+      "category": "other",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_2961",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1308",
+      "title": "Ayrim tovarlarning o'rtacha narxlari Bozorlar va do'konlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Ayrim tovarlarning o'rtacha narxlari Bozorlar va do'konlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1308.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1308.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1308.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1308.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1308.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets_and_stores",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1308",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1327",
+      "title": "Bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1327.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1327.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1327.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1327.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1327.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1327",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3771",
+      "title": "Andijon viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Andijon viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3771.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3771.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3771.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3771.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3771.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Andijan",
+      "indicator_code": "sdmx_data_3771",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3772",
+      "title": "Buxoro viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Buxoro viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3772.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3772.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3772.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3772.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3772.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Bukhara",
+      "indicator_code": "sdmx_data_3772",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3773",
+      "title": "Jizzax viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Jizzax viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3773.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3773.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3773.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3773.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3773.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Jizzakh",
+      "indicator_code": "sdmx_data_3773",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3774",
+      "title": "Qashqadaryo viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Qashqadaryo viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3774.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3774.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3774.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3774.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3774.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Kashkadarya",
+      "indicator_code": "sdmx_data_3774",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3775",
+      "title": "Navoiy viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Navoiy viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3775.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3775.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3775.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3775.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3775.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Navoi",
+      "indicator_code": "sdmx_data_3775",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3776",
+      "title": "Namangan viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Namangan viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3776.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3776.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3776.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3776.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3776.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Namangan",
+      "indicator_code": "sdmx_data_3776",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3777",
+      "title": "Samarqand viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Samarqand viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3777.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3777.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3777.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3777.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3777.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Samarkand",
+      "indicator_code": "sdmx_data_3777",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3778",
+      "title": "Surxondaryo viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Surxondaryo viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3778.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3778.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3778.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3778.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3778.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Surkhandarya",
+      "indicator_code": "sdmx_data_3778",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3779",
+      "title": "Sirdaryo viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Sirdaryo viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3779.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3779.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3779.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3779.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3779.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Syrdarya",
+      "indicator_code": "sdmx_data_3779",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3780",
+      "title": "Toshkent shahri bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Toshkent shahri bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3780.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3780.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3780.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3780.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3780.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Tashkent City",
+      "indicator_code": "sdmx_data_3780",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3781",
+      "title": "Toshkent viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Toshkent viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3781.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3781.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3781.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3781.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3781.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Tashkent Region",
+      "indicator_code": "sdmx_data_3781",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3782",
+      "title": "Farg'ona viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Farg'ona viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3782.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3782.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3782.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3782.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3782.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Fergana",
+      "indicator_code": "sdmx_data_3782",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3783",
+      "title": "Xorazm viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Xorazm viloyati bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3783.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3783.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3783.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3783.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3783.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Khorezm",
+      "indicator_code": "sdmx_data_3783",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3784",
+      "title": "Qoraqalpog'iston Respublikasi bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Qoraqalpog'iston Respublikasi bo'yicha bozorlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3784.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3784.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3784.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3784.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3784.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "markets",
+      "geographical_coverage": "Republic of Karakalpakstan",
+      "indicator_code": "sdmx_data_3784",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1329",
+      "title": "Do'konlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "context": "Do'konlardagi ayrim tovarlarning o'rtacha narxlari dinamikasi 16/11/2026 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1329.xlsx",
+        "csv": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1329.csv",
+        "json": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1329.json",
+        "xml": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1329.xml"
+      },
+      "preferred_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1329.json",
+      "preferred_format": "json",
+      "category": "official_prices",
+      "market_type": "stores",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "sdmx_data_1329",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    },
+    {
+      "base_url": "https://stat.uz/img/ini-savdo-obyektlari-royxati",
+      "title": "Iste'mol narxlari indeksini shakllantirish uchun narx kuzatuvlari olib boriladigan savdo obyektlari ro'yxati 23/06/2025 <a href=\"",
+      "context": "Iste'mol narxlari indeksini shakllantirish uchun narx kuzatuvlari olib boriladigan savdo obyektlari ro'yxati 23/06/2025 <a href=\"",
+      "urls_by_format": {
+        "xlsx": "https://stat.uz/img/ini-savdo-obyektlari-royxati.xlsx"
+      },
+      "preferred_url": "https://stat.uz/img/ini-savdo-obyektlari-royxati.xlsx",
+      "preferred_format": "xlsx",
+      "category": "official_cpi",
+      "market_type": "unknown",
+      "geographical_coverage": "Republic of Uzbekistan",
+      "indicator_code": "ini-savdo-obyektlari-royxati",
+      "source_page": "https://stat.uz/uz/rasmiy-statistika/prices-and-indexes-2"
+    }
+  ]
+}

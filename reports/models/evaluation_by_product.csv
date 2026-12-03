@@ -1,0 +1,3 @@
+product,samples,mae_uzs,rmse_uzs,wape_pct,r2
+milk,30,0.0,0.0,0.0,1.0
+potato,30,0.0,0.0,0.0,1.0

@@ -1,10 +1,11 @@
 import React, { useState, useEffect } from 'react';
-import { Map, Tag, Wallet, AlertTriangle } from 'lucide-react';
+import { Map, Tag, Wallet, AlertTriangle, TrendingUp } from 'lucide-react';
 import { DEMO_LOCATION } from '../../constants/uzbekistan';
 import ConsumerHome from './ConsumerHome';
 import DiscountsFeed from './DiscountsFeed';
 import RewardsWallet from './RewardsWallet';
 import ComplaintForm from './ComplaintForm';
+import PriceForecast from './PriceForecast';
 
 export default function ConsumerShell() {
   const [tab, setTab] = useState('home');
@@ -40,6 +41,7 @@ export default function ConsumerShell() {
 
   const tabs = [
     { id: 'home', label: "Narxlar va savat", icon: Map },
+    { id: 'forecast', label: "Narx prognozi (ML)", icon: TrendingUp },
     { id: 'discounts', label: "Chegirmalar", icon: Tag },
     { id: 'wallet', label: "Keshbek hamyon", icon: Wallet },
     { id: 'complaint', label: "Murojaat", icon: AlertTriangle },
@@ -82,6 +84,7 @@ export default function ConsumerShell() {
           onStartComplaint={handleStartComplaint}
         />
       )}
+      {tab === 'forecast' && <PriceForecast />}
       {tab === 'discounts' && <DiscountsFeed />}
       {tab === 'wallet' && <RewardsWallet />}
       {tab === 'complaint' && (

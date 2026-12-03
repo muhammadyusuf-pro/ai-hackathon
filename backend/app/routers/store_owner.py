@@ -13,6 +13,8 @@ from app.services.escalation import (
     count_store_complaints_30d,
     sync_overdue_complaints,
     recalculate_store_rating,
+    get_store_rating_breakdown,
+    RATING_PENALTY_STATUSES,
 )
 
 router = APIRouter(prefix="/api/store", tags=["Store Owner"])
@@ -42,6 +44,7 @@ def get_store_dashboard(store_id: int, db: Session = Depends(get_db)):
         .count()
     )
     count_30d = count_store_complaints_30d(db, store.id)
+    recovery = get_store_rating_breakdown(db, store.id)
 
     return {
         "store": {
@@ -61,8 +64,67 @@ def get_store_dashboard(store_id: int, db: Session = Depends(get_db)):
             "open_complaints": open_count,
             "resolved_complaints": resolved_count,
             "complaints_30d": count_30d,
-            "rating_formula_uz": "Reyting = 100 - (faol shikoyatlar soni × 3). Kelishuv bilan bekor qilingan shikoyatlar hisobga olinmaydi.",
+            "rating_formula_uz": (
+                "Reyting = 100 - (Qo'mitaga o'tgan shikoyatlarning 30 kunlik so'nuvchi jarimasi) + (har 7 shikoyatsiz kun uchun +2 ball). "
+                "3 kun ichida hal qilingan shikoyatlar reytingni tushirmaydi."
+            ),
         },
+        "rating_recovery": recovery,
+    }
+
+
+class SimulateCleanDaysRequest(BaseModel):
+    days: int = 7
+
+
+@router.post("/{store_id}/rating/simulate-clean-days")
+def simulate_clean_days(store_id: int, payload: SimulateCleanDaysRequest, db: Session = Depends(get_db)):
+    """
+    Demo helper: simulates N consecutive complaint-free days passing for this store,
+    aging past Committee-escalated complaints (30-day decay) and advancing the 7-day clean streak bonus.
+    """
+    store = db.query(Store).filter(Store.id == store_id).first()
+    if not store:
+        raise HTTPException(status_code=404, detail="Do'kon topilmadi")
+
+    days = max(1, min(30, int(payload.days)))
+    old_rating = store.honest_rating
+
+    # Age past Committee-escalated complaints by `days` to simulate N clean days without new escalations
+    past_cases = (
+        db.query(Complaint)
+        .filter(
+            Complaint.store_id == store_id,
+            Complaint.status.in_(RATING_PENALTY_STATUSES),
+        )
+        .all()
+    )
+    delta = timedelta(days=days)
+    for c in past_cases:
+        c.created_at = c.created_at - delta
+        if c.decided_at:
+            c.decided_at = c.decided_at - delta
+
+    new_rating = recalculate_store_rating(db, store_id)
+    breakdown = get_store_rating_breakdown(db, store_id)
+    db.commit()
+
+    gain = new_rating - old_rating
+    badge_msg = (
+        " Tabriklaymiz — 'Adolatli narx' (80+) belgisi tiklandi!"
+        if old_rating < HONEST_PRICE_THRESHOLD <= new_rating
+        else ""
+    )
+    return {
+        "days_simulated": days,
+        "old_rating": old_rating,
+        "new_rating": new_rating,
+        "gain": gain,
+        "rating_recovery": breakdown,
+        "message_uz": (
+            f"Demo: +{days} shikoyatsiz kun simulyatsiya qilindi. "
+            f"Reyting {old_rating} → {new_rating} (+{max(0, gain)} ball, seriya: {breakdown['clean_days_streak']} kun).{badge_msg}"
+        ),
     }
 
 
@@ -619,6 +681,21 @@ def toggle_product_availability(store_id: int, payload: ToggleStockRequest, db: 
         sp.updated_at = datetime.utcnow()
     db.commit()
 
+    # Live Competition Committee stock-withholding monitor
+    committee_alert = None
+    if not payload.in_stock:
+        try:
+            from app.services.committee_notifications import notify_on_store_stock_change
+
+            committee_alert = notify_on_store_stock_change(
+                db,
+                store_id=store_id,
+                product_code=payload.product_code,
+                in_stock=False,
+            )
+        except Exception:
+            committee_alert = None
+
     prod = db.query(Product).filter(Product.code == payload.product_code).first()
     p_name = prod.name_uz if prod else payload.product_code
     msg = (
@@ -629,6 +706,7 @@ def toggle_product_availability(store_id: int, payload: ToggleStockRequest, db: 
     return {
         "product_code": payload.product_code,
         "in_stock": bool(payload.in_stock),
+        "committee_notified": committee_alert is not None,
         "message_uz": msg,
     }
 

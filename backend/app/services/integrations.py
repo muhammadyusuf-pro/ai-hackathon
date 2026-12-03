@@ -20,7 +20,7 @@ def verify_soliq_receipt(db: Session, qr_code: str, store_id: int | None = None)
     if store_id:
         store = db.query(Store).filter(Store.id == store_id).first()
     if not store:
-        # Match Halol Savdo by default for consumer cashback demo, or Namuna if code starts with NM
+        # Match Adolat Savdo by default for consumer cashback demo, or Namuna if code starts with NM
         if "NM" in code or "NAMUNA" in code:
             store = db.query(Store).filter(Store.tax_id == "309100001").first()
         else:
@@ -30,13 +30,13 @@ def verify_soliq_receipt(db: Session, qr_code: str, store_id: int | None = None)
         store = db.query(Store).first()
 
     # Deterministic realistic receipt totals based on code hash
-    total_uzs = 84500 if "HALOL" in code or "2026" in code else 42000 + (sum(ord(c) for c in code) % 7) * 9500
+    total_uzs = 84500 if ("FAIR" in code or "HALOL" in code or "2026" in code) else 42000 + (sum(ord(c) for c in code) % 7) * 9500
 
     return {
         "integration_status": "mock_integration_ready",
         "source": "Soliq Fiskal Chek API (Demo Mock)",
         "verified": True,
-        "receipt_code": code or "SLQ-2026-HALOL-7741",
+        "receipt_code": code or "SLQ-2026-FAIR-7741",
         "store_id": store.id,
         "store_name": store.name,
         "llc_name": store.llc_name,

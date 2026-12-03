@@ -195,21 +195,55 @@ export default function InspectorAnalytics() {
             <p className="text-xs text-zinc-500 dark:text-zinc-400 mt-1 leading-relaxed">{cartel.summary_uz}</p>
           </div>
 
-          <div className="flex gap-2.5 shrink-0 num">
+          <div className="flex flex-wrap gap-2.5 shrink-0 num">
+            {cartel.precision_assessment && (
+              <div className="rounded-xl bg-rose-600 text-white px-3.5 py-2 text-center shadow-sm">
+                <div className="text-[10px] uppercase opacity-85 font-semibold">Ko'p omilli ball</div>
+                <div className="text-xl font-extrabold">{cartel.precision_assessment.confidence_score}/100</div>
+              </div>
+            )}
+            <div className="surface-subtle px-3.5 py-2 text-center">
+              <div className="text-[10px] uppercase text-zinc-400 font-semibold">SIAT ML kutilma</div>
+              <div className="text-xl font-extrabold text-emerald-600">
+                {cartel.precision_assessment?.ml_expected_pct >= 0 ? '+' : ''}
+                {cartel.precision_assessment?.ml_expected_pct ?? 1.0}%
+              </div>
+            </div>
+            <div className="surface-subtle px-3.5 py-2 text-center">
+              <div className="text-[10px] uppercase text-zinc-400 font-semibold">Zaxira chiqimi</div>
+              <div className="text-xl font-extrabold text-indigo-600 dark:text-indigo-400">
+                {cartel.cartel_stock_change_pct ?? -38}%
+              </div>
+            </div>
             <div className="surface-subtle px-3.5 py-2 text-center">
               <div className="text-[10px] uppercase text-zinc-400 font-semibold">Ulush</div>
               <div className="text-xl font-extrabold text-rose-600">{cartel.combined_market_share_pct}%</div>
             </div>
-            <div className="surface-subtle px-3.5 py-2 text-center">
-              <div className="text-[10px] uppercase text-zinc-400 font-semibold">Korrelyatsiya</div>
-              <div className="text-xl font-extrabold text-zinc-950 dark:text-white">{cartel.correlation}</div>
-            </div>
-            <div className="surface-subtle px-3.5 py-2 text-center">
-              <div className="text-[10px] uppercase text-zinc-400 font-semibold">Nazorat</div>
-              <div className="text-xl font-extrabold text-emerald-600">+{cartel.control_jump_pct}%</div>
-            </div>
           </div>
         </div>
+
+        {/* 5-Factor Precision Cartel Verification Strip (ML Forecast + Stock Withholding + Control) */}
+        {cartel.precision_assessment?.factors && (
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 num">
+            {cartel.precision_assessment.factors.map((fac) => {
+              const pct = Math.min(100, Math.round((fac.score / fac.max_score) * 100));
+              return (
+                <div key={fac.key} className="surface-subtle p-3 space-y-1.5">
+                  <div className="flex items-center justify-between gap-1 text-[11px]">
+                    <span className="font-bold text-zinc-800 dark:text-zinc-200 truncate">{fac.label_uz}</span>
+                    <span className="font-extrabold text-rose-600 shrink-0">
+                      {fac.score}/{fac.max_score}
+                    </span>
+                  </div>
+                  <div className="w-full h-1.5 rounded-full bg-zinc-200 dark:bg-obsidian-700 overflow-hidden">
+                    <div className="h-full rounded-full bg-rose-600" style={{ width: `${pct}%` }} />
+                  </div>
+                  <div className="text-[10px] text-zinc-500 dark:text-zinc-400 leading-snug">{fac.detail_uz}</div>
+                </div>
+              );
+            })}
+          </div>
+        )}
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
           <div className="lg:col-span-7 h-64 w-full surface-subtle p-3.5">
@@ -230,7 +264,7 @@ export default function InspectorAnalytics() {
                 <Line
                   type="monotone"
                   dataKey="SAM-CTRL"
-                  name="Halol Ulgurji — Nazorat (14%)"
+                  name="Mustaqil Ulgurji — Nazorat (14%)"
                   stroke="#059669"
                   strokeWidth={2.8}
                   strokeDasharray="6 4"
@@ -254,6 +288,11 @@ export default function InspectorAnalytics() {
                   <div className="font-bold text-zinc-900 dark:text-white truncate">{s.name}</div>
                   <div className="text-[10px] text-zinc-500 mt-0.5">
                     STIR <span className="font-mono">{s.tax_id}</span> · Ulush <strong>{s.market_share_pct}%</strong>
+                    {s.stock_change_pct != null && (
+                      <>
+                        {' '}· Ombor <strong className={s.stock_change_pct <= -15 ? 'text-indigo-600 dark:text-indigo-400' : 'text-emerald-600'}>{s.stock_change_pct}%</strong>
+                      </>
+                    )}
                   </div>
                 </div>
                 <div className="text-right shrink-0">
@@ -445,22 +484,54 @@ export default function InspectorAnalytics() {
             <Network className="w-4 h-4 text-rose-600" /> Chakana DBSCAN klasteri va Ustun mavqe
           </h3>
 
-          {data.collusion_signals.map((sig, idx) => (
-            <div key={idx} className="surface-subtle p-3.5 space-y-2">
-              <div className="text-xs font-bold text-zinc-900 dark:text-white">{sig.summary_uz}</div>
-              <div className="text-[10px] text-zinc-400 font-mono">
-                {sig.algorithm} · +{sig.min_pct}%..+{sig.max_pct}%
-              </div>
-              <div className="space-y-1 num">
-                {sig.stores.map((st) => (
-                  <div key={st.store_id} className="flex justify-between text-[11px] bg-white dark:bg-obsidian-900 rounded-lg px-2.5 py-1.5 border border-zinc-200/70 dark:border-obsidian-700">
-                    <span className="font-medium text-zinc-800 dark:text-zinc-200">{st.llc_name}</span>
-                    <span className="font-bold text-rose-600">+{st.pct_change}%</span>
+          {data.collusion_signals.map((sig, idx) => {
+            const prec = sig.precision_assessment;
+            return (
+              <div key={idx} className="surface-subtle p-3.5 space-y-2.5">
+                <div className="flex flex-wrap items-start justify-between gap-2">
+                  <div className="text-xs font-bold text-zinc-900 dark:text-white">{sig.summary_uz}</div>
+                  {prec && (
+                    <span className="px-2 py-0.5 rounded-md bg-rose-600 text-white text-[10px] font-extrabold shrink-0 num">
+                      {prec.confidence_score}/100
+                    </span>
+                  )}
+                </div>
+                <div className="text-[10px] text-zinc-400 font-mono">
+                  {sig.algorithm} · +{sig.min_pct}%..+{sig.max_pct}%
+                </div>
+                {prec && (
+                  <div className="flex flex-wrap gap-1.5 text-[10px] num">
+                    <span className="px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/40 text-emerald-700 dark:text-emerald-300 font-semibold">
+                      SIAT ML prognoz: {prec.ml_expected_pct >= 0 ? '+' : ''}
+                      {prec.ml_expected_pct}%
+                    </span>
+                    <span className="px-2 py-0.5 rounded-md bg-amber-50 dark:bg-amber-950/40 text-amber-800 dark:text-amber-300 font-semibold">
+                      ML dan og'ish: +{prec.excess_over_ml_pct} f.p.
+                    </span>
+                    <span className="px-2 py-0.5 rounded-md bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 font-semibold">
+                      Tugagan: {sig.flagged_out_of_stock_pct ?? 0}% (bozor: {sig.market_out_of_stock_pct ?? 0}%)
+                    </span>
+                    <span className="px-2 py-0.5 rounded-md bg-zinc-200/70 dark:bg-obsidian-800 text-zinc-700 dark:text-zinc-300 font-semibold">
+                      Shikoyatlar (30k): {prec.complaints_30d}
+                    </span>
                   </div>
-                ))}
+                )}
+                <div className="space-y-1 num">
+                  {sig.stores.map((st) => (
+                    <div key={st.store_id} className="flex items-center justify-between text-[11px] bg-white dark:bg-obsidian-900 rounded-lg px-2.5 py-1.5 border border-zinc-200/70 dark:border-obsidian-700">
+                      <span className="font-medium text-zinc-800 dark:text-zinc-200 truncate">{st.llc_name}</span>
+                      <div className="flex items-center gap-2 shrink-0">
+                        <span className={`px-1.5 py-0.5 rounded text-[9px] font-bold ${st.in_stock === false ? 'bg-indigo-100 text-indigo-700 dark:bg-indigo-950/60 dark:text-indigo-300' : 'bg-emerald-50 text-emerald-700 dark:bg-emerald-950/40 dark:text-emerald-300'}`}>
+                          {st.in_stock === false ? 'Tugagan' : 'Bor'}
+                        </span>
+                        <span className="font-bold text-rose-600">+{st.pct_change}%</span>
+                      </div>
+                    </div>
+                  ))}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
 
           <div className="space-y-2 pt-1">
             {(data.dominance_risks || []).map((dr, idx) => (

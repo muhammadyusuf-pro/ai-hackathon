@@ -70,7 +70,7 @@ export default function NearbyStoresMap({ origin, stores, selectedStore, onSelec
 
       marker.bindPopup(
         `<div style="font-size:12px;font-family:'Plus Jakarta Sans',sans-serif;">
-          <b>${st.name}</b> ${st.is_honest_price ? '<span style="color:#059669;font-weight:700;">· Halol narx</span>' : ''}<br/>
+          <b>${st.name}</b> ${st.is_honest_price ? '<span style="color:#059669;font-weight:700;">· Adolatli narx</span>' : ''}<br/>
           Savat: <b>${formatUzs(st.discounted_price_uzs)}</b><br/>
           Masofa: ${st.distance_km} km · Reyting: ${st.honest_rating}/100
         </div>`
@@ -116,7 +116,7 @@ export default function NearbyStoresMap({ origin, stores, selectedStore, onSelec
           <span className="w-3 h-3 rounded-full bg-blue-600 inline-block" /> Siz
         </span>
         <span className="inline-flex items-center gap-1.5">
-          <span className="w-3 h-3 rounded-full bg-emerald-600 inline-block" /> Halol narx (80+)
+          <span className="w-3 h-3 rounded-full bg-emerald-600 inline-block" /> Adolatli narx (80+)
         </span>
         <span className="inline-flex items-center gap-1.5">
           <span className="w-3 h-3 rounded-full bg-amber-500 inline-block" /> Oddiy do'kon

@@ -1,0 +1,903 @@
+date,original_region,original_product,raw_unit,value,observation_status,market_type,source_indicator_code,source_name
+2022-01-01,Republic of Uzbekistan,Rice,In soums for kilogram,9339.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Rice,In soums for kilogram,9397.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Rice,In soums for kilogram,9427.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Rice,In soums for kilogram,9166.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Rice,In soums for kilogram,9335.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Rice,In soums for kilogram,9623.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Rice,In soums for kilogram,9847.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Rice,In soums for kilogram,10440.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Rice,In soums for kilogram,10878.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Rice,In soums for kilogram,11413.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Rice,In soums for kilogram,11627.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Rice,In soums for kilogram,12019.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Rice,In soums for kilogram,15236.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Rice,In soums for kilogram,15017.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Rice,In soums for kilogram,14890.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Rice,In soums for kilogram,14686.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Rice,In soums for kilogram,14415.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Rice,In soums for kilogram,14518.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Rice,In soums for kilogram,15181.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Rice,In soums for kilogram,15178.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Rice,In soums for kilogram,15175.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Rice,In soums for kilogram,15156.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Barley,In soums for kilogram,3499.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Barley,In soums for kilogram,3543.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Barley,In soums for kilogram,3641.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Barley,In soums for kilogram,3754.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Barley,In soums for kilogram,3901.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Barley,In soums for kilogram,4008.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Barley,In soums for kilogram,4006.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Barley,In soums for kilogram,4126.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Barley,In soums for kilogram,4107.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Barley,In soums for kilogram,4180.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Barley,In soums for kilogram,4410.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Barley,In soums for kilogram,4418.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Barley,In soums for kilogram,4263.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Barley,In soums for kilogram,4300.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Barley,In soums for kilogram,4341.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Barley,In soums for kilogram,4362.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Barley,In soums for kilogram,4392.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Barley,In soums for kilogram,4288.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Barley,In soums for kilogram,4238.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Barley,In soums for kilogram,4262.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Barley,In soums for kilogram,4278.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Barley,In soums for kilogram,4262.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3586.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3677.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3738.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3880.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Wheat,In soums for kilogram,4036.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Wheat,In soums for kilogram,4387.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Wheat,In soums for kilogram,4356.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Wheat,In soums for kilogram,4352.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Wheat,In soums for kilogram,4325.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Wheat,In soums for kilogram,4342.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Wheat,In soums for kilogram,4389.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Wheat,In soums for kilogram,4410.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3870.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3935.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3987.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Wheat,In soums for kilogram,4031.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Wheat,In soums for kilogram,4089.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3999.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3932.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3958.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3980.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Wheat,In soums for kilogram,3987.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Corn,In soums for kilogram,3698.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Corn,In soums for kilogram,3749.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Corn,In soums for kilogram,3791.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Corn,In soums for kilogram,3952.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Corn,In soums for kilogram,4099.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Corn,In soums for kilogram,4320.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Corn,In soums for kilogram,4497.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Corn,In soums for kilogram,4539.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Corn,In soums for kilogram,4442.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Corn,In soums for kilogram,4398.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Corn,In soums for kilogram,4383.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Corn,In soums for kilogram,4380.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Corn,In soums for kilogram,4540.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Corn,In soums for kilogram,4592.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Corn,In soums for kilogram,4653.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Corn,In soums for kilogram,4743.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Corn,In soums for kilogram,4820.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Corn,In soums for kilogram,4849.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Corn,In soums for kilogram,4865.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Corn,In soums for kilogram,4852.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Corn,In soums for kilogram,4742.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Corn,In soums for kilogram,4638.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Bran,In soums for kilogram,2670.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Bran,In soums for kilogram,2741.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Bran,In soums for kilogram,2776.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Bran,In soums for kilogram,2833.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Bran,In soums for kilogram,2868.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Bran,In soums for kilogram,2939.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Bran,In soums for kilogram,2951.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Bran,In soums for kilogram,3070.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Bran,In soums for kilogram,3082.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Bran,In soums for kilogram,3145.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Bran,In soums for kilogram,3167.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Bran,In soums for kilogram,3188.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Bran,In soums for kilogram,3363.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Bran,In soums for kilogram,3429.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Bran,In soums for kilogram,3453.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Bran,In soums for kilogram,3489.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Bran,In soums for kilogram,3530.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Bran,In soums for kilogram,3533.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Bran,In soums for kilogram,3531.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Bran,In soums for kilogram,3541.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Bran,In soums for kilogram,3559.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Bran,In soums for kilogram,3576.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Schroth,In soums for kilogram,3587.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Schroth,In soums for kilogram,3622.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Schroth,In soums for kilogram,3657.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Schroth,In soums for kilogram,3712.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Schroth,In soums for kilogram,3747.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Schroth,In soums for kilogram,3840.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Schroth,In soums for kilogram,3902.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Schroth,In soums for kilogram,3964.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Schroth,In soums for kilogram,3983.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Schroth,In soums for kilogram,4089.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Schroth,In soums for kilogram,4171.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Schroth,In soums for kilogram,4218.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Schroth,In soums for kilogram,5139.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Schroth,In soums for kilogram,5221.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Schroth,In soums for kilogram,5252.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Schroth,In soums for kilogram,5271.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Schroth,In soums for kilogram,5295.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Schroth,In soums for kilogram,5316.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Schroth,In soums for kilogram,5341.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Schroth,In soums for kilogram,5353.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Schroth,In soums for kilogram,5369.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Schroth,In soums for kilogram,5376.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Husk,In soums for kilogram,3068.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Husk,In soums for kilogram,3113.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Husk,In soums for kilogram,3196.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Husk,In soums for kilogram,3233.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Husk,In soums for kilogram,3256.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Husk,In soums for kilogram,3311.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Husk,In soums for kilogram,3415.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Husk,In soums for kilogram,3381.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Husk,In soums for kilogram,3407.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Husk,In soums for kilogram,3504.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Husk,In soums for kilogram,3573.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Husk,In soums for kilogram,3611.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Husk,In soums for kilogram,4472.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Husk,In soums for kilogram,4513.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Husk,In soums for kilogram,4548.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Husk,In soums for kilogram,4548.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Husk,In soums for kilogram,4563.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Husk,In soums for kilogram,4580.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Husk,In soums for kilogram,4619.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Husk,In soums for kilogram,4635.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Husk,In soums for kilogram,4654.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Husk,In soums for kilogram,4672.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,2838.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,2910.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,3035.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,3128.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,3222.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,3334.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,3455.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,3450.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,3551.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,3618.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,3680.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,3732.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,4252.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,4269.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,4308.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,4328.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,4342.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,4318.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,4299.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,4306.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,4314.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Compound feed,In soums for kilogram,4321.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,5652.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,5735.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,5774.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,5920.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,6123.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,7178.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,7344.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,7393.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,7514.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,8232.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,8453.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,8643.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,8966.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,9013.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,9208.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,9337.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,9421.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,9393.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,9410.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,9388.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,9394.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,High-grade wheat flour,In soums for kilogram,9400.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,4329.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,4382.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,4390.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,4533.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,4806.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,5881.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,5928.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,5970.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6097.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6623.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6697.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6741.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6082.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6116.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6172.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6239.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6319.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6301.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6287.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6284.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6289.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,First grade wheat flour,In soums for kilogram,6301.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,3319.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,3338.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,3356.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,3389.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,3492.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,4636.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,4774.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,4818.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,4947.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,5165.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,5224.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,5247.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,6219.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,6249.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,6284.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,6295.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,6308.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,6269.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,6248.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,6215.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,6219.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Wheat bread from 1st grade flour,In soums for kilogram,6224.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Beef,In soums for kilogram,63579.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Beef,In soums for kilogram,63661.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Beef,In soums for kilogram,63574.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Beef,In soums for kilogram,63096.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Beef,In soums for kilogram,63345.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Beef,In soums for kilogram,63830.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Beef,In soums for kilogram,64874.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Beef,In soums for kilogram,65559.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Beef,In soums for kilogram,66360.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Beef,In soums for kilogram,67797.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Beef,In soums for kilogram,68458.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Beef,In soums for kilogram,68555.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Beef,In soums for kilogram,109658.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Beef,In soums for kilogram,111502.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Beef,In soums for kilogram,112734.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Beef,In soums for kilogram,117464.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Beef,In soums for kilogram,121813.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Beef,In soums for kilogram,123673.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Beef,In soums for kilogram,123337.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Beef,In soums for kilogram,122395.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Beef,In soums for kilogram,124252.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Beef,In soums for kilogram,126057.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Mutton,In soums for kilogram,66890.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Mutton,In soums for kilogram,67079.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Mutton,In soums for kilogram,67268.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Mutton,In soums for kilogram,66914.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Mutton,In soums for kilogram,67303.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Mutton,In soums for kilogram,67974.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Mutton,In soums for kilogram,68863.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Mutton,In soums for kilogram,69633.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Mutton,In soums for kilogram,70277.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Mutton,In soums for kilogram,71748.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Mutton,In soums for kilogram,72405.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Mutton,In soums for kilogram,72580.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Mutton,In soums for kilogram,117664.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Mutton,In soums for kilogram,119463.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Mutton,In soums for kilogram,121129.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Mutton,In soums for kilogram,126399.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Mutton,In soums for kilogram,131327.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Mutton,In soums for kilogram,132951.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Mutton,In soums for kilogram,132660.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Mutton,In soums for kilogram,132719.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Mutton,In soums for kilogram,134494.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Mutton,In soums for kilogram,136342.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Poultry,In soums for kilogram,23948.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Poultry,In soums for kilogram,23563.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Poultry,In soums for kilogram,23656.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Poultry,In soums for kilogram,24034.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Poultry,In soums for kilogram,24383.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Poultry,In soums for kilogram,24627.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Poultry,In soums for kilogram,24623.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Poultry,In soums for kilogram,24570.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Poultry,In soums for kilogram,24854.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Poultry,In soums for kilogram,25837.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Poultry,In soums for kilogram,26130.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Poultry,In soums for kilogram,26377.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Poultry,In soums for kilogram,32180.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Poultry,In soums for kilogram,32613.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Poultry,In soums for kilogram,32741.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Poultry,In soums for kilogram,32535.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Poultry,In soums for kilogram,32166.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Poultry,In soums for kilogram,32080.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Poultry,In soums for kilogram,32053.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Poultry,In soums for kilogram,32079.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Poultry,In soums for kilogram,32354.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Poultry,In soums for kilogram,32588.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,22904.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,23466.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,24028.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,24218.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,25140.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,25863.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,25938.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,26108.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,25212.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,25412.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,25705.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,26102.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,37963.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,38279.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,38610.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,39248.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,40489.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,40483.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,40076.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,39953.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,39077.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Fish of all kinds,In soums for kilogram,38721.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5214.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5334.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5331.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5271.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5282.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5298.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5311.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5338.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5405.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5611.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,5845.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,6011.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,8025.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,8110.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,8131.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,8093.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,8046.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,7989.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,7952.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,7898.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,7928.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Fresh milk (1 liter),In soums for kilogram,7982.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,10131.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,9813.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,9577.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,9369.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,9249.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,9867.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,9736.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,9487.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,9977.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,11239.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,12526.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,13279.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,12398.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,12439.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,12682.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,11909.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,11741.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,11718.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,11228.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,11334.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,11907.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Eggs (10 pieces ),In soums for kilogram,12468.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,16661.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,16572.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,16728.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,17222.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,17601.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,18301.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,18520.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,18672.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,18776.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,18987.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,18834.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,18559.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,19917.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,19978.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,20139.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,20240.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,20300.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,20255.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,20227.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,20196.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,20236.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Cottonseed oil (1 liter),In soums for kilogram,20292.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,19058.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,18945.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,19184.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,19889.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,20196.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,20768.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21001.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,20946.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,20900.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,20980.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,20775.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,20479.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21164.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21244.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21407.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21508.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21601.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21573.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21535.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21508.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21534.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Sunflower oil (1 liter),In soums for kilogram,21573.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Butter,In soums for kilogram,48385.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Butter,In soums for kilogram,48849.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Butter,In soums for kilogram,48841.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Butter,In soums for kilogram,48496.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Butter,In soums for kilogram,48735.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Butter,In soums for kilogram,49090.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Butter,In soums for kilogram,49224.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Butter,In soums for kilogram,50016.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Butter,In soums for kilogram,50473.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Butter,In soums for kilogram,51313.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Butter,In soums for kilogram,53140.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Butter,In soums for kilogram,54883.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Butter,In soums for kilogram,69722.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Butter,In soums for kilogram,69912.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Butter,In soums for kilogram,70211.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Butter,In soums for kilogram,70373.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Butter,In soums for kilogram,70359.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Butter,In soums for kilogram,70200.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Butter,In soums for kilogram,69979.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Butter,In soums for kilogram,69697.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Butter,In soums for kilogram,69685.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Butter,In soums for kilogram,70025.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Lemons,In soums for kilogram,19425.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Lemons,In soums for kilogram,19735.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Lemons,In soums for kilogram,20160.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Lemons,In soums for kilogram,20397.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Lemons,In soums for kilogram,22485.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Lemons,In soums for kilogram,26759.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Lemons,In soums for kilogram,32309.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Lemons,In soums for kilogram,34674.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Lemons,In soums for kilogram,28909.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Lemons,In soums for kilogram,22219.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Lemons,In soums for kilogram,16996.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Lemons,In soums for kilogram,13316.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Lemons,In soums for kilogram,36597.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Lemons,In soums for kilogram,37405.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Lemons,In soums for kilogram,38945.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Lemons,In soums for kilogram,43771.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Lemons,In soums for kilogram,47720.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Lemons,In soums for kilogram,49142.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Lemons,In soums for kilogram,50471.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Lemons,In soums for kilogram,50604.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Lemons,In soums for kilogram,45829.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Lemons,In soums for kilogram,37904.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Apples,In soums for kilogram,10819.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Apples,In soums for kilogram,11275.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Apples,In soums for kilogram,11314.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Apples,In soums for kilogram,11036.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Apples,In soums for kilogram,11439.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Apples,In soums for kilogram,10149.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Apples,In soums for kilogram,8479.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Apples,In soums for kilogram,8210.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Apples,In soums for kilogram,7864.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Apples,In soums for kilogram,7659.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Apples,In soums for kilogram,7836.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Apples,In soums for kilogram,8329.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Apples,In soums for kilogram,13216.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Apples,In soums for kilogram,13755.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Apples,In soums for kilogram,14379.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Apples,In soums for kilogram,15519.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Apples,In soums for kilogram,16362.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Apples,In soums for kilogram,15397.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Apples,In soums for kilogram,13492.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Apples,In soums for kilogram,12828.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Apples,In soums for kilogram,12330.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Apples,In soums for kilogram,11825.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Pears,In soums for kilogram,22362.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Pears,In soums for kilogram,23093.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Pears,In soums for kilogram,23602.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Pears,In soums for kilogram,23826.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Pears,In soums for kilogram,24420.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Pears,In soums for kilogram,23965.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Pears,In soums for kilogram,18180.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Pears,In soums for kilogram,15626.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Pears,In soums for kilogram,14679.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Pears,In soums for kilogram,15353.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Pears,In soums for kilogram,16436.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Pears,In soums for kilogram,18206.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Pears,In soums for kilogram,22077.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Pears,In soums for kilogram,22134.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Pears,In soums for kilogram,22097.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Pears,In soums for kilogram,22034.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Pears,In soums for kilogram,21642.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Pears,In soums for kilogram,20912.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Pears,In soums for kilogram,19596.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Pears,In soums for kilogram,19004.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Pears,In soums for kilogram,18782.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Pears,In soums for kilogram,18589.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Grape,In soums for kilogram,13008.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Grape,In soums for kilogram,14586.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Grape,In soums for kilogram,16705.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Grape,In soums for kilogram,18578.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Grape,In soums for kilogram,23241.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Grape,In soums for kilogram,14529.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Grape,In soums for kilogram,9843.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Grape,In soums for kilogram,8366.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Grape,In soums for kilogram,7582.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Grape,In soums for kilogram,7416.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Grape,In soums for kilogram,8335.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Grape,In soums for kilogram,10712.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Grape,In soums for kilogram,20503.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Grape,In soums for kilogram,22550.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Grape,In soums for kilogram,24773.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Grape,In soums for kilogram,26724.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Grape,In soums for kilogram,28719.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Grape,In soums for kilogram,22515.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Grape,In soums for kilogram,15057.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Grape,In soums for kilogram,13716.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Grape,In soums for kilogram,12750.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Grape,In soums for kilogram,12459.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,3773.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,4105.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,9847.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,20000.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,9807.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,3228.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,1656.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,1707.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,1773.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,1913.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,2395.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,3151.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,6687.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,0.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,0.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,0.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,5200.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,3355.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,2285.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,2659.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,2737.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Watermelon,In soums for kilogram,3007.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Melon,In soums for kilogram,4475.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Melon,In soums for kilogram,4530.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Melon,In soums for kilogram,8076.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Melon,In soums for kilogram,20000.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Melon,In soums for kilogram,12798.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Melon,In soums for kilogram,5447.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Melon,In soums for kilogram,2919.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Melon,In soums for kilogram,2798.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Melon,In soums for kilogram,2706.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Melon,In soums for kilogram,2789.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Melon,In soums for kilogram,3218.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Melon,In soums for kilogram,3977.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Melon,In soums for kilogram,7610.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Melon,In soums for kilogram,8684.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Melon,In soums for kilogram,10592.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Melon,In soums for kilogram,9375.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Melon,In soums for kilogram,6956.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Melon,In soums for kilogram,6978.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Melon,In soums for kilogram,5057.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Melon,In soums for kilogram,4617.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Melon,In soums for kilogram,4399.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Melon,In soums for kilogram,4536.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,33339.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,33612.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,33715.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,33298.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,33748.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,33971.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,34218.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,34494.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,34892.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,35175.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,35366.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,35930.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,51976.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,52354.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,52480.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,52554.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,52716.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,52972.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,53161.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,53149.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,53089.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Kishmish,In soums for kilogram,52982.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,4439.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,4778.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,4948.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,4856.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,4048.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,3514.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,3090.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,2935.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,2827.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,2759.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,2741.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,2843.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,5192.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,5189.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,4974.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,4759.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,4113.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,3687.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,3788.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,3899.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,4019.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Cabbage,In soums for kilogram,4191.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,15360.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,16236.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,16445.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,10996.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,5141.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,4202.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,3976.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,4315.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,4981.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,6789.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,13112.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,18707.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,35560.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,31104.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,25403.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,13445.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,8244.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,6188.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,5845.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,6281.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,7520.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Cucumbers,In soums for kilogram,8697.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,13886.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,14433.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,16234.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,16188.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,12211.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,7113.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,3665.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,4411.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,6158.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,7357.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,10570.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,13581.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,23570.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,25653.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,28268.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,25350.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,16250.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,7815.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,5185.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,6455.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,7985.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Tomatoes,In soums for kilogram,8914.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,22718.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,41607.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,30038.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,27709.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,16024.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,7360.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,3825.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,3289.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,3468.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,3836.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,5212.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,10385.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,30488.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,29178.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,30878.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,31969.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,19480.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,8809.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,5561.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,5147.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,5535.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Eggplant,In soums for kilogram,6082.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,17296.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,21928.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,27618.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,28051.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,17705.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,9431.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,6114.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,5528.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,5580.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,6388.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,9139.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,14217.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,30648.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,33208.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,38174.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,37354.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,21307.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,10158.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,7901.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,7537.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,8184.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Bell pepper,In soums for kilogram,9078.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,3337.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,3730.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,4083.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,4726.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,4664.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,4477.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,4129.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,3576.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,3137.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,3048.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,3096.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,3211.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,5029.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,5503.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,5933.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,6755.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,7753.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,8286.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,6722.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,5507.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,4656.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Pumpkin,In soums for kilogram,4419.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Carrot,In soums for kilogram,2206.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Carrot,In soums for kilogram,2328.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Carrot,In soums for kilogram,2486.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Carrot,In soums for kilogram,2967.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Carrot,In soums for kilogram,3116.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Carrot,In soums for kilogram,3041.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Carrot,In soums for kilogram,2817.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Carrot,In soums for kilogram,2686.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Carrot,In soums for kilogram,2673.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Carrot,In soums for kilogram,2827.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Carrot,In soums for kilogram,2961.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Carrot,In soums for kilogram,2928.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Carrot,In soums for kilogram,3453.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Carrot,In soums for kilogram,3500.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Carrot,In soums for kilogram,3486.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Carrot,In soums for kilogram,3598.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Carrot,In soums for kilogram,3729.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Carrot,In soums for kilogram,4021.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Carrot,In soums for kilogram,4485.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Carrot,In soums for kilogram,4892.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Carrot,In soums for kilogram,5504.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Carrot,In soums for kilogram,5379.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Garlic,In soums for kilogram,26092.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Garlic,In soums for kilogram,27035.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Garlic,In soums for kilogram,27552.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Garlic,In soums for kilogram,25892.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Garlic,In soums for kilogram,19764.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Garlic,In soums for kilogram,14497.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Garlic,In soums for kilogram,14729.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Garlic,In soums for kilogram,15250.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Garlic,In soums for kilogram,15535.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Garlic,In soums for kilogram,15512.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Garlic,In soums for kilogram,15821.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Garlic,In soums for kilogram,16860.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Garlic,In soums for kilogram,27221.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Garlic,In soums for kilogram,27478.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Garlic,In soums for kilogram,27622.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Garlic,In soums for kilogram,27575.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Garlic,In soums for kilogram,23993.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Garlic,In soums for kilogram,18993.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Garlic,In soums for kilogram,17298.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Garlic,In soums for kilogram,16582.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Garlic,In soums for kilogram,16162.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Garlic,In soums for kilogram,16172.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Onion,In soums for kilogram,2124.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Onion,In soums for kilogram,2278.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Onion,In soums for kilogram,2698.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Onion,In soums for kilogram,3193.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Onion,In soums for kilogram,3276.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Onion,In soums for kilogram,3454.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Onion,In soums for kilogram,4012.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Onion,In soums for kilogram,3733.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Onion,In soums for kilogram,3213.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Onion,In soums for kilogram,3082.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Onion,In soums for kilogram,3517.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Onion,In soums for kilogram,4104.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Onion,In soums for kilogram,2715.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Onion,In soums for kilogram,2696.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Onion,In soums for kilogram,2567.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Onion,In soums for kilogram,2446.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Onion,In soums for kilogram,2332.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Onion,In soums for kilogram,2379.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Onion,In soums for kilogram,2454.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Onion,In soums for kilogram,2599.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Onion,In soums for kilogram,2685.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Onion,In soums for kilogram,2768.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,4558.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,4646.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,4344.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,3807.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,3999.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,4012.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,3548.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,3571.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,3667.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,3821.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,3979.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,4188.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,5536.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,5843.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,6384.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,6619.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,6556.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,5410.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,4398.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,4293.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,4575.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Potatoes,In soums for kilogram,4847.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Beans,In soums for kilogram,12936.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Beans,In soums for kilogram,12972.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Beans,In soums for kilogram,12891.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Beans,In soums for kilogram,12754.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Beans,In soums for kilogram,12748.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Beans,In soums for kilogram,12764.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Beans,In soums for kilogram,12692.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Beans,In soums for kilogram,12686.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Beans,In soums for kilogram,12773.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Beans,In soums for kilogram,12898.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Beans,In soums for kilogram,13067.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Beans,In soums for kilogram,13297.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Beans,In soums for kilogram,20820.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Beans,In soums for kilogram,20673.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Beans,In soums for kilogram,20562.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Beans,In soums for kilogram,20377.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Beans,In soums for kilogram,19992.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Beans,In soums for kilogram,19487.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Beans,In soums for kilogram,19104.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Beans,In soums for kilogram,18983.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Beans,In soums for kilogram,19043.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Beans,In soums for kilogram,19064.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Peas,In soums for kilogram,16763.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Peas,In soums for kilogram,17167.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Peas,In soums for kilogram,17327.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Peas,In soums for kilogram,17418.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Peas,In soums for kilogram,17587.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Peas,In soums for kilogram,17736.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Peas,In soums for kilogram,17776.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Peas,In soums for kilogram,17915.8,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Peas,In soums for kilogram,18141.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Peas,In soums for kilogram,18511.7,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Peas,In soums for kilogram,18932.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Peas,In soums for kilogram,19156.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Peas,In soums for kilogram,22282.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Peas,In soums for kilogram,22309.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Peas,In soums for kilogram,22316.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Peas,In soums for kilogram,22323.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Peas,In soums for kilogram,22256.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Peas,In soums for kilogram,22091.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Peas,In soums for kilogram,21909.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Peas,In soums for kilogram,21701.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Peas,In soums for kilogram,21649.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Peas,In soums for kilogram,21624.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Mash,In soums for kilogram,12605.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Mash,In soums for kilogram,12606.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Mash,In soums for kilogram,12568.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Mash,In soums for kilogram,12401.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Mash,In soums for kilogram,12479.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Mash,In soums for kilogram,12711.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Mash,In soums for kilogram,12866.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Mash,In soums for kilogram,12919.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Mash,In soums for kilogram,13067.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Mash,In soums for kilogram,13166.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Mash,In soums for kilogram,13153.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Mash,In soums for kilogram,13176.8,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Mash,In soums for kilogram,18526.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Mash,In soums for kilogram,18640.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Mash,In soums for kilogram,18687.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Mash,In soums for kilogram,18699.1,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Mash,In soums for kilogram,18914.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Mash,In soums for kilogram,19529.7,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Mash,In soums for kilogram,19949.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Mash,In soums for kilogram,19975.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Mash,In soums for kilogram,19950.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Mash,In soums for kilogram,19636.2,observed,markets,sdmx_data_1327,Date of first publication
+2022-01-01,Republic of Uzbekistan,Sugar,In soums for kilogram,9031.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-02-01,Republic of Uzbekistan,Sugar,In soums for kilogram,9040.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-03-01,Republic of Uzbekistan,Sugar,In soums for kilogram,9701.3,observed,markets,sdmx_data_1327,Date of first publication
+2022-04-01,Republic of Uzbekistan,Sugar,In soums for kilogram,10138.9,observed,markets,sdmx_data_1327,Date of first publication
+2022-05-01,Republic of Uzbekistan,Sugar,In soums for kilogram,10609.1,observed,markets,sdmx_data_1327,Date of first publication
+2022-06-01,Republic of Uzbekistan,Sugar,In soums for kilogram,12483.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-07-01,Republic of Uzbekistan,Sugar,In soums for kilogram,13662.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-08-01,Republic of Uzbekistan,Sugar,In soums for kilogram,13629.4,observed,markets,sdmx_data_1327,Date of first publication
+2022-09-01,Republic of Uzbekistan,Sugar,In soums for kilogram,13579.0,observed,markets,sdmx_data_1327,Date of first publication
+2022-10-01,Republic of Uzbekistan,Sugar,In soums for kilogram,13667.6,observed,markets,sdmx_data_1327,Date of first publication
+2022-11-01,Republic of Uzbekistan,Sugar,In soums for kilogram,13362.5,observed,markets,sdmx_data_1327,Date of first publication
+2022-12-01,Republic of Uzbekistan,Sugar,In soums for kilogram,12866.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-01-01,Republic of Uzbekistan,Sugar,In soums for kilogram,12631.6,observed,markets,sdmx_data_1327,Date of first publication
+2026-02-01,Republic of Uzbekistan,Sugar,In soums for kilogram,12738.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-03-01,Republic of Uzbekistan,Sugar,In soums for kilogram,12953.0,observed,markets,sdmx_data_1327,Date of first publication
+2026-04-01,Republic of Uzbekistan,Sugar,In soums for kilogram,13085.3,observed,markets,sdmx_data_1327,Date of first publication
+2026-05-01,Republic of Uzbekistan,Sugar,In soums for kilogram,13173.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-06-01,Republic of Uzbekistan,Sugar,In soums for kilogram,13184.9,observed,markets,sdmx_data_1327,Date of first publication
+2026-07-01,Republic of Uzbekistan,Sugar,In soums for kilogram,13083.4,observed,markets,sdmx_data_1327,Date of first publication
+2026-08-01,Republic of Uzbekistan,Sugar,In soums for kilogram,12959.5,observed,markets,sdmx_data_1327,Date of first publication
+2026-09-01,Republic of Uzbekistan,Sugar,In soums for kilogram,12782.2,observed,markets,sdmx_data_1327,Date of first publication
+2026-10-01,Republic of Uzbekistan,Sugar,In soums for kilogram,12452.5,observed,markets,sdmx_data_1327,Date of first publication

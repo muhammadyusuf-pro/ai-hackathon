@@ -1,0 +1,24 @@
+{
+  "split_strategy": "preferred_calendar_cutoffs (train<=2024-12, val=2025, test>=2026)",
+  "total_samples": 233625,
+  "train_samples": 194584,
+  "validation_samples": 20888,
+  "test_samples": 18153,
+  "train_target_range": [
+    "2013-02-01",
+    "2024-12-01"
+  ],
+  "validation_target_range": [
+    "2025-01-01",
+    "2025-12-01"
+  ],
+  "test_target_range": [
+    "2026-01-01",
+    "2026-10-01"
+  ],
+  "feature_availability_assumptions": {
+    "price_lags_and_rolling": "Computed strictly at or before forecast_origin with shift(1) before rolling stats.",
+    "usd_uzs_rate": "0-month publication lag (published daily by CBU; month-start rate known at origin).",
+    "food_cpi_mom_lag1": "1-month conservative publication lag (CPI of month t-1 used at origin t)."
+  }
+}

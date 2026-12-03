@@ -1,0 +1,2 @@
+market_type,samples,mae_uzs,rmse_uzs,wape_pct,r2
+markets,60,0.0,0.0,0.0,1.0

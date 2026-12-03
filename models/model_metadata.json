@@ -1,0 +1,331 @@
+{
+  "version": "1.0.0",
+  "model_name": "Lasso",
+  "compute_device": "cpu",
+  "trained_at_utc": "2026-12-03T07:42:14.206817+00:00",
+  "training_period": [
+    "2013-02-01",
+    "2024-12-01"
+  ],
+  "validation_period": [
+    "2025-01-01",
+    "2025-12-01"
+  ],
+  "test_period": [
+    "2026-01-01",
+    "2026-10-01"
+  ],
+  "feature_list": [
+    "current_price_uzs",
+    "lag_1_month",
+    "lag_2_months",
+    "lag_3_months",
+    "lag_6_months",
+    "lag_12_months",
+    "rolling_mean_3",
+    "rolling_mean_6",
+    "rolling_mean_12",
+    "rolling_std_3",
+    "rolling_std_6",
+    "rolling_std_12",
+    "pct_change_1m",
+    "pct_change_3m",
+    "pct_change_6m",
+    "pct_change_12m",
+    "month",
+    "quarter",
+    "year",
+    "month_sin",
+    "month_cos",
+    "target_month",
+    "target_month_sin",
+    "target_month_cos",
+    "horizon",
+    "usd_uzs_rate",
+    "usd_uzs_pct_change_1m",
+    "usd_uzs_missing",
+    "food_cpi_mom_lag1",
+    "food_cpi_missing",
+    "product",
+    "region",
+    "market_type",
+    "unit"
+  ],
+  "numerical_features": [
+    "current_price_uzs",
+    "lag_1_month",
+    "lag_2_months",
+    "lag_3_months",
+    "lag_6_months",
+    "lag_12_months",
+    "rolling_mean_3",
+    "rolling_mean_6",
+    "rolling_mean_12",
+    "rolling_std_3",
+    "rolling_std_6",
+    "rolling_std_12",
+    "pct_change_1m",
+    "pct_change_3m",
+    "pct_change_6m",
+    "pct_change_12m",
+    "month",
+    "quarter",
+    "year",
+    "month_sin",
+    "month_cos",
+    "target_month",
+    "target_month_sin",
+    "target_month_cos",
+    "horizon",
+    "usd_uzs_rate",
+    "usd_uzs_pct_change_1m",
+    "usd_uzs_missing",
+    "food_cpi_mom_lag1",
+    "food_cpi_missing"
+  ],
+  "categorical_features": [
+    "product",
+    "region",
+    "market_type",
+    "unit"
+  ],
+  "products": [
+    "apple",
+    "barley",
+    "beef",
+    "bell_pepper",
+    "bran",
+    "butter",
+    "cabbage",
+    "carrot",
+    "compound_feed",
+    "corn",
+    "cucumber",
+    "eggs",
+    "fish",
+    "garlic",
+    "grape",
+    "husk",
+    "kishmish",
+    "legumes",
+    "lemons",
+    "mash",
+    "melon",
+    "milk",
+    "mutton",
+    "onion",
+    "pears",
+    "peas",
+    "potato",
+    "poultry",
+    "pumpkin",
+    "rice",
+    "schroth",
+    "semolina",
+    "sugar",
+    "tomato",
+    "vegetable_oil",
+    "watermelon",
+    "wheat",
+    "wheat_flour"
+  ],
+  "regions": [
+    "Andijan",
+    "Bukhara",
+    "Fergana",
+    "Jizzakh",
+    "Kashkadarya",
+    "Khorezm",
+    "Namangan",
+    "Navoi",
+    "Republic of Karakalpakstan",
+    "Republic of Uzbekistan",
+    "Samarkand",
+    "Surkhandarya",
+    "Syrdarya",
+    "Tashkent City",
+    "Tashkent Region"
+  ],
+  "market_types": [
+    "markets",
+    "markets_and_stores",
+    "stores"
+  ],
+  "horizons": [
+    1,
+    2,
+    3
+  ],
+  "validation_metrics": {
+    "mae_uzs": 1829.57,
+    "rmse_uzs": 4056.84,
+    "wape_pct": 8.59,
+    "r2": 0.9753
+  },
+  "test_metrics": {
+    "mae_uzs": 1573.6,
+    "rmse_uzs": 3261.15,
+    "wape_pct": 6.98,
+    "r2": 0.9876
+  },
+  "validation_p90_abs_error_by_horizon": {
+    "1": 3057.9,
+    "2": 5228.7,
+    "3": 6973.9
+  },
+  "naive_benchmarks_test": [
+    {
+      "benchmark": "Reference: Previous-Month Price",
+      "samples": 18153,
+      "mae_uzs": 1667.26,
+      "rmse_uzs": 3972.06,
+      "wape_pct": 7.39,
+      "r2": 0.9816
+    },
+    {
+      "benchmark": "Reference: Previous-Year Price",
+      "samples": 17239,
+      "mae_uzs": 2969.75,
+      "rmse_uzs": 5771.49,
+      "wape_pct": 13.15,
+      "r2": 0.9613
+    }
+  ],
+  "data_sources": [
+    {
+      "indicator_code": "CBU-USD-UZS",
+      "source_name": "Central Bank of Uzbekistan Official USD/UZS Exchange Rate",
+      "source_url": "https://cbu.uz/uz/arkhiv-kursov-valyut/json/USD/"
+    },
+    {
+      "indicator_code": "sdmx_data_1285",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1285.json"
+    },
+    {
+      "indicator_code": "sdmx_data_1286",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1286.json"
+    },
+    {
+      "indicator_code": "sdmx_data_1287",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1287.json"
+    },
+    {
+      "indicator_code": "sdmx_data_1288",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1288.json"
+    },
+    {
+      "indicator_code": "sdmx_data_1289",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1289.json"
+    },
+    {
+      "indicator_code": "sdmx_data_1290",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1290.json"
+    },
+    {
+      "indicator_code": "sdmx_data_1291",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1291.json"
+    },
+    {
+      "indicator_code": "sdmx_data_1292",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1292.json"
+    },
+    {
+      "indicator_code": "sdmx_data_1308",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1308.json"
+    },
+    {
+      "indicator_code": "sdmx_data_1327",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1327.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3771",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3771.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3772",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3772.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3773",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3773.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3774",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3774.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3775",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3775.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3776",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3776.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3777",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3777.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3778",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3778.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3779",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3779.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3780",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3780.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3781",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3781.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3782",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3782.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3783",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3783.json"
+    },
+    {
+      "indicator_code": "sdmx_data_3784",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_3784.json"
+    },
+    {
+      "indicator_code": "sdmx_data_1329",
+      "source_name": "Date of first publication",
+      "source_url": "https://api.siat.stat.uz/media/uploads/sdmx/sdmx_data_1329.json"
+    },
+    {
+      "indicator_code": "ini-savdo-obyektlari-royxati",
+      "source_name": "Iste'mol narxlari indeksini shakllantirish uchun narx kuzatuvlari olib boriladigan savdo obyektlari ro'yxati 23/06/2025 <a href=\"",
+      "source_url": "https://stat.uz/img/ini-savdo-obyektlari-royxati.xlsx"
+    }
+  ]
+}
